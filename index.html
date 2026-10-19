@@ -2,12 +2,15 @@
 <html lang="vi" data-theme="light">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="theme-color" content="#0284c7">
+  <meta name="description" content="VVK STEM Bilingual Offline Portal - Cổng mô phỏng tương tác Toán học & Khoa học STEM song ngữ ngoại tuyến Trường THPT Võ Văn Kiệt">
   <title>VVK STEM | Trường THPT Võ Văn Kiệt</title>
   
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/img/LogoVVK.png">
+  <link rel="manifest" href="manifest.json">
   
   <!-- Standalone Stylesheet -->
   <link rel="stylesheet" href="assets/css/styles.css">
@@ -18,8 +21,8 @@
   <header class="app-header">
     <div class="app-header-inner">
       <!-- School Identity & Portal Title -->
-      <a href="#" class="brand-link" id="btn-brand-home" title="Làm mới trang">
-        <img src="assets/img/LogoVVK.png" alt="Logo THPT Võ Văn Kiệt" class="brand-logo">
+      <a href="#" class="brand-link" id="btn-brand-home" title="Làm mới trang" aria-label="Trang chủ VVK STEM Portal">
+        <img src="assets/img/LogoVVK.png" alt="Logo THPT Võ Văn Kiệt" class="brand-logo" width="40" height="40">
         <div class="brand-text">
           <span class="brand-title">VVK STEM</span>
           <span class="brand-subtitle">Trường THPT Võ Văn Kiệt</span>
@@ -29,27 +32,27 @@
       <!-- Quick Actions (Fullscreen, Theme, Language) -->
       <div class="header-actions">
         <!-- Fullscreen Button -->
-        <button id="btn-fullscreen" class="action-btn" title="Toàn màn hình (F11)">
+        <button id="btn-fullscreen" class="action-btn" title="Toàn màn hình (F11)" aria-label="Toàn màn hình">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
           <span data-i18n="fullscreen">Toàn màn hình</span>
         </button>
 
         <!-- Theme Toggle -->
-        <button id="theme-toggle-btn" class="action-btn" title="Đổi giao diện (Sáng / Tối / Máy chiếu)">
+        <button id="theme-toggle-btn" class="action-btn" title="Đổi giao diện (Sáng / Tối / Máy chiếu)" aria-label="Đổi giao diện màu sắc">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
           <span data-i18n="themeDark">Tối</span>
         </button>
 
         <!-- Language Switcher with Crisp SVG Flags -->
-        <div class="lang-switch-group">
-          <button id="lang-vi-btn" class="lang-btn active" title="Tiếng Việt">
+        <div class="lang-switch-group" role="group" aria-label="Chọn ngôn ngữ">
+          <button id="lang-vi-btn" class="lang-btn active" title="Tiếng Việt" aria-label="Chuyển sang Tiếng Việt">
             <svg class="flag-icon" viewBox="0 0 30 20" width="20" height="14" aria-hidden="true">
               <rect width="30" height="20" rx="2" fill="#da251d"/>
               <polygon points="15,4 16.35,8.15 20.71,8.15 17.18,10.71 18.53,14.85 15,12.29 11.47,14.85 12.82,10.71 9.29,8.15 13.65,8.15" fill="#ffde00"/>
             </svg>
             <span>VI</span>
           </button>
-          <button id="lang-en-btn" class="lang-btn" title="English">
+          <button id="lang-en-btn" class="lang-btn" title="English" aria-label="Switch to English">
             <svg class="flag-icon" viewBox="0 0 60 30" width="20" height="14" aria-hidden="true">
               <clipPath id="uk-flag-clip"><rect width="60" height="30" rx="4"/></clipPath>
               <g clip-path="url(#uk-flag-clip)">
@@ -68,15 +71,15 @@
   </header>
 
   <!-- Filter & Search Section -->
-  <section class="control-section">
+  <section class="control-section" aria-label="Tìm kiếm và bộ lọc">
     <div class="app-container">
       <!-- Search Box -->
       <div class="search-bar-wrapper">
-        <div class="search-icon">
+        <div class="search-icon" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
         </div>
-        <input type="text" id="search-input" class="search-input" placeholder="Tìm kiếm bài học theo tên, khái niệm, từ khóa..." autocomplete="off" spellcheck="false">
-        <button id="search-clear-btn" class="search-clear-btn" title="Xóa tìm kiếm">
+        <input type="text" id="search-input" class="search-input" placeholder="Tìm kiếm bài học theo tên, khái niệm, từ khóa..." autocomplete="off" spellcheck="false" aria-label="Ô tìm kiếm bài học mô phỏng">
+        <button id="search-clear-btn" class="search-clear-btn" title="Xóa tìm kiếm" aria-label="Xóa nội dung tìm kiếm" style="display:none;">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
         </button>
       </div>
@@ -90,24 +93,24 @@
       </div>
 
       <!-- Subject Navigation Tabs (Clean Horizontal Pills) -->
-      <nav class="subject-nav-bar" id="subject-nav-bar" aria-label="Môn học">
+      <nav class="subject-nav-bar" id="subject-nav-bar" aria-label="Phân loại môn học">
         <!-- Rendered dynamically by app.js -->
       </nav>
     </div>
   </section>
 
   <!-- Main Content Layout -->
-  <main class="main-content">
+  <main class="main-content" id="main-content">
     <div class="app-container">
       <!-- Toolbar (Count, Grade Filter, Sort, View Toggle) -->
       <div class="content-toolbar">
-        <div class="results-badge" id="results-count">
+        <div class="results-badge" id="results-count" aria-live="polite">
           <!-- e.g. 120 bài học mô phỏng -->
         </div>
 
         <div class="toolbar-actions">
           <!-- Grade Level Filter Chips -->
-          <div class="grade-filter-group" id="grade-pills">
+          <div class="grade-filter-group" id="grade-pills" role="group" aria-label="Lọc theo cấp học">
             <button class="grade-chip active" data-grade="all" data-i18n="gradeAll">Tất cả cấp</button>
             <button class="grade-chip" data-grade="elementary" data-i18n="gradeElementary">Tiểu học</button>
             <button class="grade-chip" data-grade="middle" data-i18n="gradeMiddle">THCS</button>
@@ -118,20 +121,22 @@
           <!-- Sort Selector -->
           <div class="sort-group">
             <label for="sort-select" class="sort-label" data-i18n="sortLabel">Sắp xếp:</label>
-            <select id="sort-select" class="sort-select">
+            <select id="sort-select" class="sort-select" aria-label="Tiêu chí sắp xếp">
               <option value="name-asc" data-i18n="sortNameAsc">Tên (A → Z)</option>
               <option value="name-desc" data-i18n="sortNameDesc">Tên (Z → A)</option>
               <option value="subject" data-i18n="sortSubject">Theo môn học</option>
               <option value="featured" data-i18n="sortFeatured">Ưu tiên nổi bật</option>
+              <option value="recent" data-i18n="sortRecent">Mới mở gần đây</option>
+              <option value="favorites" data-i18n="sortFavorites">Đã lưu yêu thích</option>
             </select>
           </div>
 
           <!-- Grid/List View Switch -->
-          <div class="view-mode-group">
-            <button class="view-btn active" id="view-grid-btn" title="Dạng lưới thẻ">
+          <div class="view-mode-group" role="group" aria-label="Chế độ hiển thị">
+            <button class="view-btn active" id="view-grid-btn" title="Dạng lưới thẻ" aria-label="Chế độ xem dạng lưới thẻ">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
             </button>
-            <button class="view-btn" id="view-list-btn" title="Dạng danh sách hàng">
+            <button class="view-btn" id="view-list-btn" title="Dạng danh sách hàng" aria-label="Chế độ xem dạng danh sách hàng">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
             </button>
           </div>
@@ -139,19 +144,19 @@
       </div>
 
       <!-- Simulation Cards Grid -->
-      <div id="sim-grid" class="sim-cards-grid">
+      <div id="sim-grid" class="sim-cards-grid" aria-live="polite">
         <!-- Rendered dynamically by app.js -->
       </div>
     </div>
   </main>
 
   <!-- In-App Modal Player -->
-  <div class="modal-overlay" id="modal-overlay">
+  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-sim-title">
     <div class="modal-window">
       <!-- Modal Header -->
       <div class="modal-header">
         <div class="modal-header-left">
-          <div class="modal-icon-badge" id="modal-sim-icon"></div>
+          <div class="modal-icon-badge" id="modal-sim-icon" aria-hidden="true"></div>
           <div class="modal-header-text">
             <span class="badge-subject-modal" id="modal-subject-badge">Vật lý</span>
             <h2 class="modal-title-text" id="modal-sim-title">Tên mô phỏng</h2>
@@ -160,15 +165,15 @@
 
         <div class="modal-header-right">
           <!-- Modal Language Switcher -->
-          <div class="modal-lang-switch">
-            <button id="modal-lang-vi" class="modal-lang-btn active" title="Bản tiếng Việt">
+          <div class="modal-lang-switch" role="group" aria-label="Ngôn ngữ bài mô phỏng">
+            <button id="modal-lang-vi" class="modal-lang-btn active" title="Bản tiếng Việt" aria-label="Xem bản tiếng Việt">
               <svg class="flag-icon" viewBox="0 0 30 20" width="18" height="12" aria-hidden="true">
                 <rect width="30" height="20" rx="2" fill="#da251d"/>
                 <polygon points="15,4 16.35,8.15 20.71,8.15 17.18,10.71 18.53,14.85 15,12.29 11.47,14.85 12.82,10.71 9.29,8.15 13.65,8.15" fill="#ffde00"/>
               </svg>
               <span>Tiếng Việt</span>
             </button>
-            <button id="modal-lang-en" class="modal-lang-btn" title="English version">
+            <button id="modal-lang-en" class="modal-lang-btn" title="English version" aria-label="View English version">
               <svg class="flag-icon" viewBox="0 0 60 30" width="18" height="12" aria-hidden="true">
                 <clipPath id="uk-flag-modal-clip"><rect width="60" height="30" rx="4"/></clipPath>
                 <g clip-path="url(#uk-flag-modal-clip)">
@@ -184,15 +189,15 @@
           </div>
 
           <!-- Controls -->
-          <button id="modal-btn-reload" class="modal-control-btn" title="Tải lại bài học">
+          <button id="modal-btn-reload" class="modal-control-btn" title="Tải lại bài học" aria-label="Tải lại bài học">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
             <span data-i18n="modalReload">Tải lại</span>
           </button>
-          <button id="modal-btn-fullscreen" class="modal-control-btn" title="Toàn màn hình">
+          <button id="modal-btn-fullscreen" class="modal-control-btn" title="Toàn màn hình" aria-label="Toàn màn hình cửa sổ mô phỏng">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
             <span data-i18n="modalFullscreen">Toàn màn hình</span>
           </button>
-          <button id="modal-btn-close" class="modal-close-btn" title="Đóng [Esc]">
+          <button id="modal-btn-close" class="modal-close-btn" title="Đóng [Esc]" aria-label="Đóng cửa sổ mô phỏng (Esc)">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
             <span data-i18n="modalClose">Đóng</span>
           </button>
@@ -205,18 +210,53 @@
           <div class="loader-spinner"></div>
           <p data-i18n="modalLoading">Đang nạp mô phỏng bài học...</p>
         </div>
-        <iframe id="modal-iframe" class="modal-iframe" src="about:blank" allowfullscreen></iframe>
+        <iframe id="modal-iframe" class="modal-iframe" src="about:blank" title="Khung hiển thị mô phỏng tương tác" allowfullscreen></iframe>
       </div>
     </div>
   </div>
 
+  <!-- Footer with PhET CC-BY 4.0 Attribution -->
+  <footer class="app-footer">
+    <div class="app-container">
+      <div class="footer-inner">
+        <div class="footer-brand-col">
+          <img src="assets/img/LogoVVK.png" alt="Logo THPT Võ Văn Kiệt" class="footer-logo" width="36" height="36">
+          <div class="footer-brand-info">
+            <h3 class="footer-brand-name">VVK STEM Bilingual Offline Portal</h3>
+            <p class="footer-tagline" data-i18n="footerTagline">Trường THPT Võ Văn Kiệt • Cổng tra cứu và khởi chạy mô phỏng STEM ngoại tuyến</p>
+          </div>
+        </div>
+
+        <div class="footer-license-col">
+          <p class="footer-credit" data-i18n="footerCredit">
+            Các mô phỏng tương tác bản quyền thuộc về <strong>PhET Interactive Simulations, University of Colorado Boulder</strong> (<a href="https://phet.colorado.edu" target="_blank" rel="noopener noreferrer">phet.colorado.edu</a>), phát hành theo giấy phép <strong>Creative Commons Attribution 4.0 (CC BY 4.0)</strong>.
+          </p>
+          <div class="footer-badges">
+            <span class="footer-pill">120 Bài học mô phỏng</span>
+            <span class="footer-pill">100% Offline &amp; Không thu thập dữ liệu</span>
+            <span class="footer-pill">Song ngữ Việt - Anh</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
   <!-- Back To Top Button -->
-  <button id="btn-back-to-top" class="back-to-top-btn" title="Lên đầu trang">
+  <button id="btn-back-to-top" class="back-to-top-btn" title="Lên đầu trang" aria-label="Cuộn lên đầu trang">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
   </button>
 
   <!-- Local Standalone Scripts -->
   <script src="assets/js/sims-data.js"></script>
   <script src="assets/js/app.js"></script>
+
+  <!-- Service Worker Registration for PWA -->
+  <script>
+    if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+  </script>
 </body>
 </html>

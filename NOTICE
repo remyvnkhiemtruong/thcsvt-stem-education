@@ -1,0 +1,29 @@
+# NOTICE - Third-Party Attribution & Modifications
+
+## PhET Interactive Simulations Attribution
+
+This repository includes offline educational simulations originally created and maintained by:
+
+**PhET Interactive Simulations**  
+**University of Colorado Boulder**  
+Website: https://phet.colorado.edu  
+
+PhET simulations are published under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.  
+License text: https://creativecommons.org/licenses/by/4.0/
+
+### Statement of Modifications
+
+In compliance with the CC BY 4.0 license requirement to indicate if changes were made:
+
+1. **Localization & Bilingual Support**:
+   - Vietnamese interface translations (`index_vi.html`) and Vietnamese topic categorizations were applied/verified for pedagogical use in Vietnamese high school curricula (GDPT 2018).
+   - English interface (`index_en.html`) was retained for bilingual immersion.
+
+2. **Interface Streamlining for Classroom Projection**:
+   - The in-simulation navigation menu was streamlined to retain essential teaching tools: **Screenshot** and **Fullscreen**, removing external online links for pure offline focus.
+
+3. **Offline Packaging & Zero-Tracking Engine**:
+   - Redundant duplicate builds and external online tracking scripts (Google Tag Manager) were cleaned or disabled (`?yotta=false`) to ensure 100% offline functionality without making background network calls.
+
+### Disclaimer
+This educational project is independently packaged by Trường THPT Võ Văn Kiệt for high school teaching and learning. It is not officially endorsed by, affiliated with, or sponsored by PhET or the University of Colorado Boulder.

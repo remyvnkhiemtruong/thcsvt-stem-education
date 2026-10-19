@@ -162,6 +162,8 @@
       sortNameDesc: 'Tên (Z → A)',
       sortSubject: 'Theo môn học',
       sortFeatured: 'Ưu tiên nổi bật',
+      sortRecent: 'Mới mở gần đây',
+      sortFavorites: 'Đã lưu yêu thích',
       showingResults: 'Hiển thị',
       simulationsCount: 'bài học mô phỏng',
       emptyTitle: 'Không tìm thấy bài học phù hợp',
@@ -172,7 +174,9 @@
       modalNewTab: 'Tab mới',
       modalClose: 'Đóng',
       modalLoading: 'Đang nạp mô phỏng bài học...',
-      launchBtn: 'Mở mô phỏng'
+      launchBtn: 'Mở mô phỏng',
+      footerTagline: 'Trường THPT Võ Văn Kiệt • Cổng tra cứu và khởi chạy mô phỏng STEM ngoại tuyến',
+      footerCredit: 'Các mô phỏng tương tác bản quyền thuộc về PhET Interactive Simulations, University of Colorado Boulder (phet.colorado.edu), phát hành theo giấy phép Creative Commons Attribution 4.0 (CC BY 4.0).'
     },
     en: {
       siteTitle: 'VVK STEM | Vo Van Kiet High School',
@@ -192,6 +196,8 @@
       sortNameDesc: 'Name (Z → A)',
       sortSubject: 'By Subject',
       sortFeatured: 'Most Popular',
+      sortRecent: 'Recently Played',
+      sortFavorites: 'Bookmarks',
       showingResults: 'Showing',
       simulationsCount: 'simulations',
       emptyTitle: 'No simulations found',
@@ -202,34 +208,66 @@
       modalNewTab: 'New Tab',
       modalClose: 'Close',
       modalLoading: 'Loading simulation...',
-      launchBtn: 'Launch Simulation'
+      launchBtn: 'Launch Simulation',
+      footerTagline: 'Vo Van Kiet High School • Offline STEM & Math Interactive Simulations Portal',
+      footerCredit: 'Interactive simulations copyright by PhET Interactive Simulations, University of Colorado Boulder (phet.colorado.edu), released under Creative Commons Attribution 4.0 (CC BY 4.0).'
     }
   };
+
+  // --- Safe LocalStorage Utilities ---
+  function safeStorageGet(key, defaultVal) {
+    try {
+      const val = localStorage.getItem(key);
+      return val !== null ? val : defaultVal;
+    } catch (e) {
+      console.warn(`[VVK Portal] safeStorageGet('${key}') fallback:`, e);
+      return defaultVal;
+    }
+  }
+
+  function safeStorageGetJson(key, defaultVal) {
+    try {
+      const raw = localStorage.getItem(key);
+      return raw ? JSON.parse(raw) : defaultVal;
+    } catch (e) {
+      console.warn(`[VVK Portal] safeStorageGetJson('${key}') fallback:`, e);
+      return defaultVal;
+    }
+  }
+
+  function safeStorageSet(key, val) {
+    try {
+      localStorage.setItem(key, typeof val === 'string' ? val : JSON.stringify(val));
+    } catch (e) {
+      console.warn(`[VVK Portal] safeStorageSet('${key}') failed:`, e);
+    }
+  }
 
   // --- Diacritic Removal Helper ---
   function removeDiacritics(str) {
     if (!str) return '';
-    return str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[đĐ]/g, 'd').toLowerCase().trim();
+    return str.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[đĐ]/g, 'd').toLowerCase().trim();
   }
 
   // --- State Store ---
   const state = {
-    lang: localStorage.getItem('vvk_portal_lang') || 'vi',
-    theme: localStorage.getItem('vvk_portal_theme') || 'light',
+    lang: safeStorageGet('vvk_portal_lang', 'vi'),
+    theme: safeStorageGet('vvk_portal_theme', 'light'),
     subject: 'all',
     grade: 'all',
     searchQuery: '',
     sortBy: 'name-asc',
-    viewMode: localStorage.getItem('vvk_portal_view') || 'grid',
-    favorites: JSON.parse(localStorage.getItem('vvk_portal_favorites') || '[]'),
-    recent: JSON.parse(localStorage.getItem('vvk_portal_recent') || '[]'),
+    viewMode: safeStorageGet('vvk_portal_view', 'grid'),
+    favorites: safeStorageGetJson('vvk_portal_favorites', []),
+    recent: safeStorageGetJson('vvk_portal_recent', []),
     currentSimInModal: null,
-    currentSimModalLang: 'vi'
+    currentSimModalLang: 'vi',
+    previousActiveElement: null
   };
 
   function getSimDatabase() {
     if (typeof VVK_SIMULATIONS !== 'undefined') return VVK_SIMULATIONS;
-        return [];
+    return [];
   }
 
   // --- Cached Elements ---
@@ -285,7 +323,7 @@
   // --- Theme Controller ---
   function applyTheme(theme) {
     state.theme = theme;
-    localStorage.setItem('vvk_portal_theme', theme);
+    safeStorageSet('vvk_portal_theme', theme);
     elements.html.setAttribute('data-theme', theme);
     const t = I18N[state.lang] || I18N.vi;
 
@@ -318,7 +356,7 @@
       const isActive = state.subject === s.id;
 
       return `
-        <button class="subject-tab-btn ${isActive ? 'active' : ''}" data-subject="${s.id}">
+        <button class="subject-tab-btn ${isActive ? 'active' : ''}" data-subject="${s.id}" aria-label="${title} (${count} bài học)">
           <span>${title}</span>
           <span class="subject-tab-badge">${count}</span>
         </button>
@@ -357,8 +395,8 @@
   // --- Localization Engine ---
   function applyLanguage(lang) {
     state.lang = lang;
-    localStorage.setItem('vvk_portal_lang', lang);
-    const t = I18N[lang];
+    safeStorageSet('vvk_portal_lang', lang);
+    const t = I18N[lang] || I18N.vi;
 
     if (elements.langViBtn && elements.langEnBtn) {
       elements.langViBtn.classList.toggle('active', lang === 'vi');
@@ -379,39 +417,134 @@
     renderSimulations();
   }
 
-  // --- Simulation Filter & Sorting Engine ---
+  // --- Simulation Filter & Scoring Engine ---
   function getFilteredSimulations() {
     const simList = getSimDatabase();
     let list = [...simList];
-    const q = removeDiacritics(state.searchQuery);
+    const isVi = state.lang === 'vi';
 
+    // 1. Subject filter
     if (state.subject !== 'all') {
       list = list.filter(s => s.subject === state.subject);
     }
 
+    // 2. Grade filter
     if (state.grade !== 'all') {
       list = list.filter(s => s.grades && s.grades.includes(state.grade));
     }
 
-    if (q) {
-      list = list.filter(s => {
-        const viTitle = removeDiacritics(s.viTitle);
-        const enTitle = removeDiacritics(s.enTitle);
-        const viTopic = removeDiacritics(s.subtopicVi);
-        const enTopic = removeDiacritics(s.subtopicEn);
-        const id = removeDiacritics(s.id);
-        return viTitle.includes(q) || enTitle.includes(q) || viTopic.includes(q) || enTopic.includes(q) || id.includes(q);
-      });
-    }
+    // 3. Search query tokenization & relevance scoring
+    const rawQ = state.searchQuery.trim();
+    const normQ = removeDiacritics(rawQ);
 
-    if (state.sortBy === 'name-asc') {
-      list.sort((a, b) => (state.lang === 'vi' ? a.viTitle.localeCompare(b.viTitle, 'vi') : a.enTitle.localeCompare(b.enTitle, 'en')));
-    } else if (state.sortBy === 'name-desc') {
-      list.sort((a, b) => (state.lang === 'vi' ? b.viTitle.localeCompare(a.viTitle, 'vi') : b.enTitle.localeCompare(a.enTitle, 'en')));
-    } else if (state.sortBy === 'subject') {
-      list.sort((a, b) => a.subject.localeCompare(b.subject));
-    } else if (state.sortBy === 'featured') {
-      list.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+    if (normQ) {
+      const tokens = normQ.split(/\s+/).filter(t => t.length > 0);
+      const scored = [];
+
+      for (const sim of list) {
+        let score = 0;
+        const viTitle = removeDiacritics(sim.viTitle || '');
+        const enTitle = removeDiacritics(sim.enTitle || '');
+        const id = removeDiacritics(sim.id || '');
+        const viTopic = removeDiacritics(sim.subtopicVi || '');
+        const enTopic = removeDiacritics(sim.subtopicEn || '');
+        const viKws = (sim.keywords && sim.keywords.vi ? sim.keywords.vi : []).map(removeDiacritics);
+        const enKws = (sim.keywords && sim.keywords.en ? sim.keywords.en : []).map(removeDiacritics);
+
+        // Exact title match
+        if (viTitle === normQ || enTitle === normQ) {
+          score += 150;
+        } else if (viTitle.startsWith(normQ) || enTitle.startsWith(normQ)) {
+          score += 80;
+        } else if (viTitle.includes(normQ) || enTitle.includes(normQ)) {
+          score += 50;
+        }
+
+        // Exact ID match
+        if (id === normQ) {
+          score += 100;
+        } else if (id.includes(normQ)) {
+          score += 40;
+        }
+
+        // Exact keyword phrase match
+        if (viKws.includes(normQ) || enKws.includes(normQ)) {
+          score += 70;
+        }
+
+        // Token matches
+        let matchedTokens = 0;
+        for (const tok of tokens) {
+          let matched = false;
+          if (viTitle.includes(tok) || enTitle.includes(tok)) {
+            score += 25;
+            matched = true;
+          }
+          if (viKws.some(k => k.includes(tok)) || enKws.some(k => k.includes(tok))) {
+            score += 20;
+            matched = true;
+          }
+          if (viTopic.includes(tok) || enTopic.includes(tok)) {
+            score += 10;
+            matched = true;
+          }
+          if (id.includes(tok)) {
+            score += 10;
+            matched = true;
+          }
+          if (matched) matchedTokens++;
+        }
+
+        if (tokens.length > 1 && matchedTokens === tokens.length) {
+          score += 30; // bonus for all tokens matching
+        }
+
+        // Noise elimination for short 1-2 char queries (e.g. "ph")
+        if (normQ.length <= 2) {
+          try {
+            const wb = new RegExp(`\\b${normQ}\\b`, 'i');
+            const hasExactWord = wb.test(viTitle) || wb.test(enTitle) ||
+                                 viKws.some(k => wb.test(k)) || enKws.some(k => wb.test(k)) ||
+                                 id.startsWith(normQ);
+            if (!hasExactWord) score = 0;
+          } catch (e) {
+            // ignore regex error
+          }
+        }
+
+        if (score > 0) {
+          scored.push({ sim, score });
+        }
+      }
+
+      scored.sort((a, b) => b.score - a.score);
+      list = scored.map(item => item.sim);
+    } else {
+      // Sorting when no search query
+      if (state.sortBy === 'name-asc') {
+        list.sort((a, b) => (isVi ? a.viTitle.localeCompare(b.viTitle, 'vi') : a.enTitle.localeCompare(b.enTitle, 'en')));
+      } else if (state.sortBy === 'name-desc') {
+        list.sort((a, b) => (isVi ? b.viTitle.localeCompare(a.viTitle, 'vi') : b.enTitle.localeCompare(a.enTitle, 'en')));
+      } else if (state.sortBy === 'subject') {
+        list.sort((a, b) => a.subject.localeCompare(b.subject));
+      } else if (state.sortBy === 'featured') {
+        list.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+      } else if (state.sortBy === 'recent') {
+        list.sort((a, b) => {
+          const idxA = state.recent.indexOf(a.id);
+          const idxB = state.recent.indexOf(b.id);
+          if (idxA === -1 && idxB === -1) return 0;
+          if (idxA === -1) return 1;
+          if (idxB === -1) return -1;
+          return idxA - idxB;
+        });
+      } else if (state.sortBy === 'favorites') {
+        list.sort((a, b) => {
+          const isFavA = state.favorites.includes(a.id) ? 1 : 0;
+          const isFavB = state.favorites.includes(b.id) ? 1 : 0;
+          return isFavB - isFavA;
+        });
+      }
     }
 
     return list;
@@ -432,7 +565,7 @@
   function renderSimulations() {
     const totalSims = getSimDatabase().length;
     const list = getFilteredSimulations();
-    const t = I18N[state.lang];
+    const t = I18N[state.lang] || I18N.vi;
     const isVi = state.lang === 'vi';
 
     if (elements.resultsCount) {
@@ -464,16 +597,16 @@
       const simSvg = getSimSvg(sim);
 
       return `
-        <article class="sim-card subject-${sim.subject}" data-id="${sim.id}">
+        <article class="sim-card subject-${sim.subject}" data-id="${sim.id}" tabindex="0" role="article" aria-label="${primaryTitle}">
           <div class="sim-card-top">
             <span class="subject-badge">${subjectName}</span>
-            <button class="star-bookmark-btn ${isFav ? 'active' : ''}" data-fav-id="${sim.id}" title="${isFav ? (isVi ? 'Bỏ lưu' : 'Unfavorite') : (isVi ? 'Lưu bài học' : 'Favorite')}">
+            <button class="star-bookmark-btn ${isFav ? 'active' : ''}" data-fav-id="${sim.id}" aria-label="${isFav ? (isVi ? 'Bỏ lưu yêu thích: ' + primaryTitle : 'Remove bookmark: ' + primaryTitle) : (isVi ? 'Lưu yêu thích: ' + primaryTitle : 'Bookmark: ' + primaryTitle)}" aria-pressed="${isFav}">
               ${isFav ? CORE_ICONS.star : CORE_ICONS.starOutline}
             </button>
           </div>
 
-          <div class="sim-card-body" onclick="window.vvkOpenModal('${sim.id}', '${state.lang}')">
-            <div class="sim-icon-box" title="${primaryTitle}">
+          <div class="sim-card-body" data-open-sim="${sim.id}">
+            <div class="sim-icon-box" title="${primaryTitle}" aria-hidden="true">
               ${simSvg}
             </div>
             <div class="sim-card-text">
@@ -484,33 +617,31 @@
           </div>
 
           <div class="sim-card-footer">
-            <div class="sim-grade-tags">
+            <div class="sim-grade-tags" aria-label="Cấp học phù hợp">
               ${getGradeLabels(sim.grades || [])}
             </div>
-            <button class="btn-open-sim" onclick="window.vvkOpenModal('${sim.id}', '${state.lang}')" title="${btnText}">
+            <button class="btn-open-sim" data-open-sim="${sim.id}" aria-label="${btnText}: ${primaryTitle}">
               ${CORE_ICONS.play} <span>${btnText}</span>
             </button>
           </div>
         </article>
       `;
     }).join('');
-
-    elements.simGrid.querySelectorAll('.star-bookmark-btn').forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        const id = btn.getAttribute('data-fav-id');
-        toggleFavorite(id);
-      });
-    });
   }
 
-  // --- Favorite Management ---
+  // --- Favorite & History Management ---
   function toggleFavorite(id) {
     const idx = state.favorites.indexOf(id);
     if (idx === -1) state.favorites.push(id);
     else state.favorites.splice(idx, 1);
-    localStorage.setItem('vvk_portal_favorites', JSON.stringify(state.favorites));
+    safeStorageSet('vvk_portal_favorites', state.favorites);
     renderSimulations();
+  }
+
+  function recordRecentSim(id) {
+    if (!id) return;
+    state.recent = [id, ...state.recent.filter(item => item !== id)].slice(0, 24);
+    safeStorageSet('vvk_portal_recent', state.recent);
   }
 
   // --- Modal Player ---
@@ -518,6 +649,8 @@
     const sim = getSimDatabase().find(s => s.id === id);
     if (!sim) return;
 
+    recordRecentSim(id);
+    state.previousActiveElement = document.activeElement;
     state.currentSimInModal = sim;
     state.currentSimModalLang = lang;
 
@@ -536,13 +669,20 @@
     if (elements.modalLangEn) elements.modalLangEn.classList.toggle('active', !isVi);
 
     elements.modalLoader.style.display = 'flex';
-    elements.modalIframe.src = filePath;
+    // Append ?yotta=false to guarantee 100% pure offline runtime without pinging analytics
+    const separator = filePath.includes('?') ? '&' : '?';
+    elements.modalIframe.src = `${filePath}${separator}yotta=false`;
     elements.modalIframe.onload = () => {
       elements.modalLoader.style.display = 'none';
     };
 
     elements.modalOverlay.classList.add('active');
     document.body.style.overflow = 'hidden';
+
+    // Set initial focus to close button for a11y
+    if (elements.modalClose) {
+      elements.modalClose.focus();
+    }
   }
 
   function closeModal() {
@@ -550,6 +690,11 @@
     elements.modalIframe.src = 'about:blank';
     state.currentSimInModal = null;
     document.body.style.overflow = '';
+
+    // Restore focus back to the triggering element
+    if (state.previousActiveElement && typeof state.previousActiveElement.focus === 'function') {
+      state.previousActiveElement.focus();
+    }
   }
 
   function switchModalLanguage(newLang) {
@@ -573,6 +718,37 @@
     } else {
       if (document.exitFullscreen) document.exitFullscreen();
       else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+    }
+  }
+
+  // Focus trap inside modal
+  function handleModalTrap(e) {
+    if (!elements.modalOverlay.classList.contains('active')) return;
+
+    if (e.key === 'Escape') {
+      closeModal();
+      return;
+    }
+
+    if (e.key === 'Tab') {
+      const focusable = elements.modalOverlay.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+      const focusableArr = Array.from(focusable);
+      if (focusableArr.length === 0) return;
+
+      const firstEl = focusableArr[0];
+      const lastEl = focusableArr[focusableArr.length - 1];
+
+      if (e.shiftKey) {
+        if (document.activeElement === firstEl) {
+          lastEl.focus();
+          e.preventDefault();
+        }
+      } else {
+        if (document.activeElement === lastEl) {
+          firstEl.focus();
+          e.preventDefault();
+        }
+      }
     }
   }
 
@@ -643,7 +819,7 @@
     if (elements.viewToggleGrid && elements.viewToggleList) {
       elements.viewToggleGrid.addEventListener('click', () => {
         state.viewMode = 'grid';
-        localStorage.setItem('vvk_portal_view', 'grid');
+        safeStorageSet('vvk_portal_view', 'grid');
         elements.viewToggleGrid.classList.add('active');
         elements.viewToggleList.classList.remove('active');
         renderSimulations();
@@ -651,7 +827,7 @@
 
       elements.viewToggleList.addEventListener('click', () => {
         state.viewMode = 'list';
-        localStorage.setItem('vvk_portal_view', 'list');
+        safeStorageSet('vvk_portal_view', 'list');
         elements.viewToggleList.classList.add('active');
         elements.viewToggleGrid.classList.remove('active');
         renderSimulations();
@@ -687,12 +863,49 @@
     if (elements.modalReload) elements.modalReload.addEventListener('click', reloadModal);
     if (elements.modalFullscreen) elements.modalFullscreen.addEventListener('click', toggleModalFullscreen);
 
-    // Esc key
-    window.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && elements.modalOverlay.classList.contains('active')) {
-        closeModal();
-      }
-    });
+    // Modal trap & keyboard
+    window.addEventListener('keydown', handleModalTrap);
+
+    // Grid Event Delegation for accessible clicks and keyboard actions
+    if (elements.simGrid) {
+      elements.simGrid.addEventListener('click', (e) => {
+        // Star bookmark button
+        const favBtn = e.target.closest('.star-bookmark-btn');
+        if (favBtn) {
+          e.stopPropagation();
+          const id = favBtn.getAttribute('data-fav-id');
+          if (id) toggleFavorite(id);
+          return;
+        }
+
+        // Open sim button or card body
+        const openTrigger = e.target.closest('[data-open-sim]');
+        if (openTrigger) {
+          const simId = openTrigger.getAttribute('data-open-sim');
+          if (simId) openModal(simId, state.lang);
+          return;
+        }
+
+        // Fallback: click anywhere on card
+        const card = e.target.closest('.sim-card');
+        if (card) {
+          const simId = card.getAttribute('data-id');
+          if (simId) openModal(simId, state.lang);
+        }
+      });
+
+      // Keyboard accessible card (Enter or Space)
+      elements.simGrid.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          const card = e.target.closest('.sim-card');
+          if (card && e.target === card) {
+            e.preventDefault();
+            const simId = card.getAttribute('data-id');
+            if (simId) openModal(simId, state.lang);
+          }
+        }
+      });
+    }
 
     // Back to top
     window.addEventListener('scroll', () => {

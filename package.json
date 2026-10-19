@@ -1,0 +1,25 @@
+{
+  "name": "vvk-stem-portal",
+  "version": "1.1.0",
+  "description": "Kho Mô Phỏng VVK STEM Song Ngữ Ngoại Tuyến (Trường THPT Võ Văn Kiệt)",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "check": "node scripts/check-catalog.js",
+    "test": "node scripts/check-catalog.js"
+  },
+  "keywords": [
+    "phet",
+    "stem",
+    "simulations",
+    "education",
+    "offline",
+    "bilingual",
+    "vietnam",
+    "physics",
+    "chemistry",
+    "mathematics",
+    "biology"
+  ],
+  "author": "Trường THPT Võ Văn Kiệt",
+  "license": "MIT"
+}

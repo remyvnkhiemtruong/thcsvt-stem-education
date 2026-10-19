@@ -61,7 +61,25 @@ const VVK_SIMULATIONS = [
     "viPath": "under-pressure/index_vi.html",
     "enPath": "under-pressure/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "áp suất",
+        "áp suất chất lưu",
+        "định luật pascal",
+        "áp suất thủy tĩnh",
+        "chất lỏng",
+        "độ sâu"
+      ],
+      "en": [
+        "under pressure",
+        "fluid pressure",
+        "pascal's principle",
+        "hydrostatic pressure",
+        "depth",
+        "atmosphere"
+      ]
+    }
   },
   {
     "id": "gene-expression-essentials",
@@ -81,7 +99,32 @@ const VVK_SIMULATIONS = [
     "viPath": "gene-expression-essentials/index_vi.html",
     "enPath": "gene-expression-essentials/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "biểu hiện gene : những điều cơ bản",
+        "biểu hiện gene",
+        "gene",
+        "phiên mã",
+        "dịch mã",
+        "dna",
+        "mrna",
+        "protein",
+        "di truyền học",
+        "sinh học phân tử"
+      ],
+      "en": [
+        "gene expression essentials",
+        "gene expression",
+        "transcription",
+        "translation",
+        "dna",
+        "mrna",
+        "protein synthesis",
+        "genetics",
+        "genes"
+      ]
+    }
   },
   {
     "id": "expression-exchange",
@@ -101,7 +144,24 @@ const VVK_SIMULATIONS = [
     "viPath": "expression-exchange/index_vi.html",
     "enPath": "expression-exchange/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "biểu thức",
+        "biểu thức đại số",
+        "rút gọn biểu thức",
+        "đồng dạng",
+        "biến số x y",
+        "đại số"
+      ],
+      "en": [
+        "expression exchange",
+        "algebraic expressions",
+        "combining like terms",
+        "variables",
+        "algebra"
+      ]
+    }
   },
   {
     "id": "balloons-and-static-electricity",
@@ -122,7 +182,23 @@ const VVK_SIMULATIONS = [
     "viPath": "balloons-and-static-electricity/index_vi.html",
     "enPath": "balloons-and-static-electricity/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "bong bóng và tĩnh điện",
+        "bong bóng tĩnh điện",
+        "tĩnh điện",
+        "hút đẩy điện tích",
+        "nhiễm điện do cọ xát"
+      ],
+      "en": [
+        "balloons and static electricity",
+        "static electricity",
+        "polarization",
+        "electric charge",
+        "friction"
+      ]
+    }
   },
   {
     "id": "circuit-construction-kit-ac",
@@ -142,7 +218,32 @@ const VVK_SIMULATIONS = [
     "viPath": "circuit-construction-kit-ac/index_vi.html",
     "enPath": "circuit-construction-kit-ac/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "bộ lắp ráp mạch điện: ac",
+        "mạch điện",
+        "xoay chiều",
+        "dòng điện xoay chiều",
+        "ac",
+        "tụ điện",
+        "cuộn cảm",
+        "tần số",
+        "dao động điện từ",
+        "mạch rlc"
+      ],
+      "en": [
+        "circuit construction kit: ac",
+        "circuit",
+        "circuits",
+        "ac",
+        "alternating current",
+        "capacitor",
+        "inductor",
+        "frequency",
+        "rlc circuit"
+      ]
+    }
   },
   {
     "id": "circuit-construction-kit-ac-virtual-lab",
@@ -162,7 +263,29 @@ const VVK_SIMULATIONS = [
     "viPath": "circuit-construction-kit-ac-virtual-lab/index_vi.html",
     "enPath": "circuit-construction-kit-ac-virtual-lab/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "bộ lắp ráp mạch điện: ac - phòng thí nghiệm ảo",
+        "mạch điện",
+        "xoay chiều",
+        "thí nghiệm ảo",
+        "ac",
+        "tụ điện",
+        "cuộn cảm",
+        "dòng điện xoay chiều"
+      ],
+      "en": [
+        "circuit construction kit: ac - virtual lab",
+        "circuit",
+        "circuits",
+        "ac",
+        "virtual lab",
+        "alternating current",
+        "capacitor",
+        "inductor"
+      ]
+    }
   },
   {
     "id": "circuit-construction-kit-dc",
@@ -182,7 +305,40 @@ const VVK_SIMULATIONS = [
     "viPath": "circuit-construction-kit-dc/index_vi.html",
     "enPath": "circuit-construction-kit-dc/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "bộ lắp ráp mạch điện: dc",
+        "mạch điện",
+        "dòng điện",
+        "điện một chiều",
+        "dc",
+        "điện trở",
+        "pin",
+        "nguồn điện",
+        "bóng đèn",
+        "vôn kế",
+        "ampe kế",
+        "định luật ohm",
+        "nối tiếp",
+        "song song"
+      ],
+      "en": [
+        "circuit construction kit: dc",
+        "circuit",
+        "circuits",
+        "dc",
+        "direct current",
+        "resistor",
+        "battery",
+        "light bulb",
+        "voltmeter",
+        "ammeter",
+        "ohm's law",
+        "series",
+        "parallel"
+      ]
+    }
   },
   {
     "id": "circuit-construction-kit-dc-virtual-lab",
@@ -202,7 +358,33 @@ const VVK_SIMULATIONS = [
     "viPath": "circuit-construction-kit-dc-virtual-lab/index_vi.html",
     "enPath": "circuit-construction-kit-dc-virtual-lab/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "bộ lắp ráp mạch điện: dc - phòng thí nghiệm ảo",
+        "mạch điện",
+        "thí nghiệm ảo",
+        "dòng điện",
+        "dc",
+        "điện trở",
+        "pin",
+        "vôn kế",
+        "ampe kế",
+        "định luật ohm"
+      ],
+      "en": [
+        "circuit construction kit: dc - virtual lab",
+        "circuit",
+        "circuits",
+        "virtual lab",
+        "dc",
+        "resistor",
+        "battery",
+        "voltmeter",
+        "ammeter",
+        "ohm's law"
+      ]
+    }
   },
   {
     "id": "number-pairs",
@@ -221,7 +403,22 @@ const VVK_SIMULATIONS = [
     "viPath": "number-pairs/index_vi.html",
     "enPath": "number-pairs/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "cặp số",
+        "cặp số cộng thành 10",
+        "tách gộp số",
+        "phép cộng cơ bản",
+        "số học tiểu học"
+      ],
+      "en": [
+        "number pairs",
+        "number bonds",
+        "combinations of 10",
+        "early math"
+      ]
+    }
   },
   {
     "id": "balancing-act",
@@ -242,7 +439,26 @@ const VVK_SIMULATIONS = [
     "viPath": "balancing-act/index_vi.html",
     "enPath": "balancing-act/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "đòn bẩy",
+        "cân bằng",
+        "momen lực",
+        "trọng tâm",
+        "cánh tay đòn",
+        "bập bênh"
+      ],
+      "en": [
+        "balancing act",
+        "balance",
+        "lever",
+        "torque",
+        "center of mass",
+        "rotational equilibrium",
+        "seesaw"
+      ]
+    }
   },
   {
     "id": "balancing-chemical-equations",
@@ -262,7 +478,25 @@ const VVK_SIMULATIONS = [
     "viPath": "balancing-chemical-equations/index_vi.html",
     "enPath": "balancing-chemical-equations/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "cân bằng phương trình phản ứng hoá học",
+        "cân bằng phương trình hóa học",
+        "phương trình hóa học",
+        "phản ứng hóa học",
+        "hệ số phản ứng",
+        "bảo toàn nguyên tố"
+      ],
+      "en": [
+        "balancing chemical equations",
+        "chemical reactions",
+        "reactants",
+        "products",
+        "coefficients",
+        "stoichiometry"
+      ]
+    }
   },
   {
     "id": "gases-intro",
@@ -282,7 +516,23 @@ const VVK_SIMULATIONS = [
     "viPath": "gases-intro/index_vi.html",
     "enPath": "gases-intro/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "chất khí: phần giới thiệu",
+        "chất khí cơ bản",
+        "áp suất khí",
+        "phân tử khí",
+        "nhiệt độ và áp suất"
+      ],
+      "en": [
+        "gases intro",
+        "gas pressure",
+        "gas molecules",
+        "temperature",
+        "volume"
+      ]
+    }
   },
   {
     "id": "reactants-products-and-leftovers",
@@ -302,7 +552,26 @@ const VVK_SIMULATIONS = [
     "viPath": "reactants-products-and-leftovers/index_vi.html",
     "enPath": "reactants-products-and-leftovers/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "chất phản ứng, sản phẩm và chất dư",
+        "chất phản ứng",
+        "sản phẩm",
+        "chất dư",
+        "chất giới hạn",
+        "tính theo phương trình",
+        "tỉ lệ mol"
+      ],
+      "en": [
+        "reactants, products and leftovers",
+        "reactants products and leftovers",
+        "limiting reactant",
+        "excess reactant",
+        "stoichiometry",
+        "yield"
+      ]
+    }
   },
   {
     "id": "natural-selection",
@@ -323,7 +592,29 @@ const VVK_SIMULATIONS = [
     "viPath": "natural-selection/index_vi.html",
     "enPath": "natural-selection/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "chọn lọc tự nhiên",
+        "tiến hóa",
+        "đột biến",
+        "thích nghi",
+        "thỏ",
+        "di truyền",
+        "sinh thái",
+        "quần thể"
+      ],
+      "en": [
+        "natural selection",
+        "evolution",
+        "mutation",
+        "adaptation",
+        "bunnies",
+        "survival of the fittest",
+        "genetics",
+        "population"
+      ]
+    }
   },
   {
     "id": "projectile-motion",
@@ -344,7 +635,28 @@ const VVK_SIMULATIONS = [
     "viPath": "projectile-motion/index_vi.html",
     "enPath": "projectile-motion/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "chuyển động của đạn tử",
+        "chuyển động ném",
+        "ném xiên",
+        "ném ngang",
+        "quỹ đạo",
+        "tầm xa",
+        "tầm cao",
+        "gia tốc trọng trường"
+      ],
+      "en": [
+        "projectile motion",
+        "trajectory",
+        "range",
+        "height",
+        "launch angle",
+        "gravity",
+        "kinematics"
+      ]
+    }
   },
   {
     "id": "pendulum-lab",
@@ -365,7 +677,27 @@ const VVK_SIMULATIONS = [
     "viPath": "pendulum-lab/index_vi.html",
     "enPath": "pendulum-lab/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "con lắc",
+        "con lắc đơn",
+        "dao động điều hòa",
+        "chu kỳ con lắc",
+        "chiều dài dây",
+        "gia tốc rơi tự do",
+        "năng lượng"
+      ],
+      "en": [
+        "pendulum lab",
+        "simple pendulum",
+        "period",
+        "harmonic motion",
+        "length",
+        "gravity",
+        "conservation of energy"
+      ]
+    }
   },
   {
     "id": "masses-and-springs",
@@ -386,7 +718,25 @@ const VVK_SIMULATIONS = [
     "viPath": "masses-and-springs/index_vi.html",
     "enPath": "masses-and-springs/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "khối lượng và lò xo",
+        "con lắc lò xo",
+        "dao động điều hòa",
+        "chu kỳ",
+        "độ cứng",
+        "trọng lực"
+      ],
+      "en": [
+        "masses and springs",
+        "harmonic oscillator",
+        "period",
+        "spring constant",
+        "gravity",
+        "oscillation"
+      ]
+    }
   },
   {
     "id": "masses-and-springs-basics",
@@ -406,7 +756,25 @@ const VVK_SIMULATIONS = [
     "viPath": "masses-and-springs-basics/index_vi.html",
     "enPath": "masses-and-springs-basics/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "con lắc lò xo: phần cơ bản",
+        "con lắc lò xo cơ bản",
+        "dao động",
+        "chu kỳ",
+        "lực đàn hồi",
+        "lò xo"
+      ],
+      "en": [
+        "masses and springs: basics",
+        "masses and springs basics",
+        "springs",
+        "oscillation",
+        "period",
+        "elasticity"
+      ]
+    }
   },
   {
     "id": "vector-addition",
@@ -427,7 +795,15 @@ const VVK_SIMULATIONS = [
     "viPath": "vector-addition/index_vi.html",
     "enPath": "vector-addition/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "cộng vector"
+      ],
+      "en": [
+        "vector addition"
+      ]
+    }
   },
   {
     "id": "vector-addition-equations",
@@ -447,7 +823,15 @@ const VVK_SIMULATIONS = [
     "viPath": "vector-addition-equations/index_vi.html",
     "enPath": "vector-addition-equations/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "cộng vector: phương trình"
+      ],
+      "en": [
+        "vector addition: equations"
+      ]
+    }
   },
   {
     "id": "energy-skate-park",
@@ -467,7 +851,27 @@ const VVK_SIMULATIONS = [
     "viPath": "energy-skate-park/index_vi.html",
     "enPath": "energy-skate-park/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "công viên ván trượt",
+        "công viên năng lượng",
+        "trượt ván",
+        "động năng",
+        "thế năng",
+        "cơ năng",
+        "bảo toàn cơ năng",
+        "ma sát"
+      ],
+      "en": [
+        "energy skate park",
+        "kinetic energy",
+        "potential energy",
+        "conservation of energy",
+        "mechanical energy",
+        "friction"
+      ]
+    }
   },
   {
     "id": "energy-skate-park-basics",
@@ -487,7 +891,25 @@ const VVK_SIMULATIONS = [
     "viPath": "energy-skate-park-basics/index_vi.html",
     "enPath": "energy-skate-park-basics/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "công viên ván trượt: phần cơ bản",
+        "công viên năng lượng cơ bản",
+        "động năng",
+        "thế năng",
+        "bảo toàn năng lượng",
+        "trượt máng"
+      ],
+      "en": [
+        "energy skate park: basics",
+        "energy skate park basics",
+        "kinetic energy",
+        "potential energy",
+        "conservation of energy",
+        "track"
+      ]
+    }
   },
   {
     "id": "molecule-polarity",
@@ -507,7 +929,24 @@ const VVK_SIMULATIONS = [
     "viPath": "molecule-polarity/index_vi.html",
     "enPath": "molecule-polarity/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "cực tính của phân tử",
+        "phân cực phân tử",
+        "độ âm điện",
+        "momen lưỡng cực",
+        "liên kết phân cực",
+        "hóa học"
+      ],
+      "en": [
+        "molecule polarity",
+        "electronegativity",
+        "dipole moment",
+        "polar bonds",
+        "nonpolar"
+      ]
+    }
   },
   {
     "id": "area-builder",
@@ -527,7 +966,23 @@ const VVK_SIMULATIONS = [
     "viPath": "area-builder/index_vi.html",
     "enPath": "area-builder/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "xây dựng diện tích",
+        "diện tích",
+        "chu vi",
+        "hình học phẳng",
+        "ô vuông đơn vị"
+      ],
+      "en": [
+        "area builder",
+        "area and perimeter",
+        "geometry",
+        "unit squares",
+        "perimeter"
+      ]
+    }
   },
   {
     "id": "acid-base-solutions",
@@ -548,7 +1003,36 @@ const VVK_SIMULATIONS = [
     "viPath": "acid-base-solutions/index_vi.html",
     "enPath": "acid-base-solutions/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "dung dịch acid-base",
+        "axit",
+        "bazơ",
+        "axit bazo",
+        "ph",
+        "nồng độ",
+        "dung dịch",
+        "ion h+",
+        "ion oh-",
+        "chỉ thị màu",
+        "axit mạnh",
+        "axit yếu"
+      ],
+      "en": [
+        "acid-base solutions",
+        "acid",
+        "base",
+        "acids and bases",
+        "ph",
+        "concentration",
+        "solutions",
+        "hydronium",
+        "hydroxide",
+        "strong acid",
+        "weak acid"
+      ]
+    }
   },
   {
     "id": "area-model-algebra",
@@ -568,7 +1052,22 @@ const VVK_SIMULATIONS = [
     "viPath": "area-model-algebra/index_vi.html",
     "enPath": "area-model-algebra/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "đại số với mô hình diện tích",
+        "mô hình diện tích đại số",
+        "nhân đa thức",
+        "phân tích nhân tử",
+        "hằng đẳng thức"
+      ],
+      "en": [
+        "area model algebra",
+        "algebraic multiplication",
+        "factoring",
+        "polynomials"
+      ]
+    }
   },
   {
     "id": "equality-explorer",
@@ -588,7 +1087,23 @@ const VVK_SIMULATIONS = [
     "viPath": "equality-explorer/index_vi.html",
     "enPath": "equality-explorer/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "đẳng thức",
+        "khám phá đẳng thức",
+        "cân bằng phương trình",
+        "tìm ẩn số x",
+        "giải phương trình"
+      ],
+      "en": [
+        "equality explorer",
+        "equations",
+        "solving for x",
+        "balance scale",
+        "algebra"
+      ]
+    }
   },
   {
     "id": "equality-explorer-two-variables",
@@ -608,7 +1123,23 @@ const VVK_SIMULATIONS = [
     "viPath": "equality-explorer-two-variables/index_vi.html",
     "enPath": "equality-explorer-two-variables/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "đẳng thức: 2 biến",
+        "hệ phương trình",
+        "hai ẩn số x y",
+        "cân bằng hai biến",
+        "đại số"
+      ],
+      "en": [
+        "equality explorer: two variables",
+        "equality explorer two variables",
+        "system of equations",
+        "two variables x and y",
+        "algebra"
+      ]
+    }
   },
   {
     "id": "equality-explorer-basics",
@@ -628,7 +1159,23 @@ const VVK_SIMULATIONS = [
     "viPath": "equality-explorer-basics/index_vi.html",
     "enPath": "equality-explorer-basics/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "đẳng thức: phần cơ bản",
+        "đẳng thức cơ bản",
+        "cân bằng số lượng",
+        "hai vế phương trình",
+        "phép tính"
+      ],
+      "en": [
+        "equality explorer: basics",
+        "equality explorer basics",
+        "equations",
+        "balance",
+        "simple algebra"
+      ]
+    }
   },
   {
     "id": "charges-and-fields",
@@ -648,7 +1195,26 @@ const VVK_SIMULATIONS = [
     "viPath": "charges-and-fields/index_vi.html",
     "enPath": "charges-and-fields/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "điện tích và điện trường",
+        "điện tích",
+        "điện trường",
+        "đường sức điện",
+        "điện thế",
+        "đẳng thế",
+        "vectơ điện trường"
+      ],
+      "en": [
+        "charges and fields",
+        "electric field",
+        "electric potential",
+        "equipotential",
+        "field lines",
+        "voltage"
+      ]
+    }
   },
   {
     "id": "resistance-in-a-wire",
@@ -668,7 +1234,28 @@ const VVK_SIMULATIONS = [
     "viPath": "resistance-in-a-wire/index_vi.html",
     "enPath": "resistance-in-a-wire/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "điện trở",
+        "dây dẫn",
+        "điện trở suất",
+        "tiết diện",
+        "chiều dài dây",
+        "mạch điện",
+        "vật dẫn"
+      ],
+      "en": [
+        "resistance in a wire",
+        "resistance",
+        "wire",
+        "resistivity",
+        "cross-sectional area",
+        "length",
+        "circuit",
+        "conductor"
+      ]
+    }
   },
   {
     "id": "beers-law-lab",
@@ -688,7 +1275,27 @@ const VVK_SIMULATIONS = [
     "viPath": "beers-law-lab/index_vi.html",
     "enPath": "beers-law-lab/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "định luật beer",
+        "định luật beer lambert",
+        "hấp thụ ánh sáng",
+        "độ truyền qua",
+        "quang phổ hấp thụ",
+        "nồng độ dung dịch",
+        "bước sóng"
+      ],
+      "en": [
+        "beer's law lab",
+        "beer's law",
+        "absorbance",
+        "transmittance",
+        "spectrophotometry",
+        "concentration",
+        "light path"
+      ]
+    }
   },
   {
     "id": "coulombs-law",
@@ -708,7 +1315,25 @@ const VVK_SIMULATIONS = [
     "viPath": "coulombs-law/index_vi.html",
     "enPath": "coulombs-law/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "định luật coulomb",
+        "lực tĩnh điện",
+        "điện tích",
+        "hút đẩy",
+        "tương tác điện",
+        "khoảng cách"
+      ],
+      "en": [
+        "coulomb's law",
+        "electrostatic force",
+        "electric charge",
+        "attraction",
+        "repulsion",
+        "charges"
+      ]
+    }
   },
   {
     "id": "faradays-law",
@@ -729,7 +1354,25 @@ const VVK_SIMULATIONS = [
     "viPath": "faradays-law/index_vi.html",
     "enPath": "faradays-law/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "định luật faraday",
+        "cảm ứng điện từ",
+        "từ thông",
+        "nam châm",
+        "cuộn dây",
+        "suất điện động cảm ứng"
+      ],
+      "en": [
+        "faraday's law",
+        "electromagnetic induction",
+        "magnetic flux",
+        "magnet",
+        "coil",
+        "voltage induction"
+      ]
+    }
   },
   {
     "id": "hookes-law",
@@ -749,7 +1392,25 @@ const VVK_SIMULATIONS = [
     "viPath": "hookes-law/index_vi.html",
     "enPath": "hookes-law/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "định luật hooke",
+        "lò xo",
+        "lực đàn hồi",
+        "độ biến dạng",
+        "độ cứng lò xo k",
+        "năng lượng đàn hồi"
+      ],
+      "en": [
+        "hooke's law",
+        "spring",
+        "elastic force",
+        "spring constant",
+        "displacement",
+        "elastic energy"
+      ]
+    }
   },
   {
     "id": "keplers-laws",
@@ -769,7 +1430,27 @@ const VVK_SIMULATIONS = [
     "viPath": "keplers-laws/index_vi.html",
     "enPath": "keplers-laws/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "định luật kepler",
+        "quỹ đạo",
+        "elip",
+        "trái đất",
+        "hành tinh",
+        "chuyển động thiên thể",
+        "chu kỳ quỹ đạo"
+      ],
+      "en": [
+        "kepler's laws",
+        "orbit",
+        "ellipse",
+        "earth",
+        "planets",
+        "astronomy",
+        "orbital period"
+      ]
+    }
   },
   {
     "id": "ohms-law",
@@ -789,7 +1470,28 @@ const VVK_SIMULATIONS = [
     "viPath": "ohms-law/index_vi.html",
     "enPath": "ohms-law/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "định luật ohm",
+        "mạch điện",
+        "hiệu điện thế",
+        "cường độ dòng điện",
+        "điện trở",
+        "v=ir",
+        "vôn",
+        "ampe"
+      ],
+      "en": [
+        "ohm's law",
+        "circuit",
+        "voltage",
+        "current",
+        "resistance",
+        "v=ir",
+        "resistor"
+      ]
+    }
   },
   {
     "id": "graphing-slope-intercept",
@@ -809,7 +1511,28 @@ const VVK_SIMULATIONS = [
     "viPath": "graphing-slope-intercept/index_vi.html",
     "enPath": "graphing-slope-intercept/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "đồ thị độ dốc - đoạn chắn",
+        "đồ thị",
+        "hệ số góc",
+        "y=mx+b",
+        "đường thẳng",
+        "tung độ gốc",
+        "hàm số",
+        "toạ độ"
+      ],
+      "en": [
+        "graphing slope-intercept",
+        "slope intercept",
+        "graph",
+        "slope",
+        "y-intercept",
+        "linear function",
+        "coordinates"
+      ]
+    }
   },
   {
     "id": "graphing-quadratics",
@@ -829,7 +1552,28 @@ const VVK_SIMULATIONS = [
     "viPath": "graphing-quadratics/index_vi.html",
     "enPath": "graphing-quadratics/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "đồ thị hàm bậc 2",
+        "đồ thị",
+        "hàm số bậc hai",
+        "parabol",
+        "đỉnh parabol",
+        "trục đối xứng",
+        "nghiệm phương trình",
+        "tam thức bậc hai"
+      ],
+      "en": [
+        "graphing quadratics",
+        "parabola",
+        "vertex",
+        "axis of symmetry",
+        "roots",
+        "quadratic equation",
+        "functions"
+      ]
+    }
   },
   {
     "id": "graphing-lines",
@@ -849,7 +1593,28 @@ const VVK_SIMULATIONS = [
     "viPath": "graphing-lines/index_vi.html",
     "enPath": "graphing-lines/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "đồ thị hàm tuyến tính",
+        "đồ thị",
+        "hàm số",
+        "đường thẳng",
+        "hệ số góc",
+        "phương trình bậc nhất",
+        "toạ độ x y",
+        "giao điểm trục toạ độ"
+      ],
+      "en": [
+        "graphing lines",
+        "graph",
+        "linear equation",
+        "slope",
+        "y-intercept",
+        "coordinates",
+        "linear functions"
+      ]
+    }
   },
   {
     "id": "isotopes-and-atomic-mass",
@@ -869,7 +1634,24 @@ const VVK_SIMULATIONS = [
     "viPath": "isotopes-and-atomic-mass/index_vi.html",
     "enPath": "isotopes-and-atomic-mass/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "đồng vị và nguyên tử khối",
+        "đồng vị",
+        "nguyên tử khối",
+        "khối lượng nguyên tử trung bình",
+        "phần trăm đồng vị",
+        "bảng tuần hoàn"
+      ],
+      "en": [
+        "isotopes and atomic mass",
+        "atomic mass",
+        "isotopes",
+        "abundance",
+        "average atomic mass"
+      ]
+    }
   },
   {
     "id": "number-line-operations",
@@ -889,7 +1671,22 @@ const VVK_SIMULATIONS = [
     "viPath": "number-line-operations/index_vi.html",
     "enPath": "number-line-operations/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "đường thẳng số: các phép toán",
+        "phép tính trục số",
+        "cộng trừ số nguyên",
+        "chuyển động trục số"
+      ],
+      "en": [
+        "number line: operations",
+        "number line operations",
+        "adding integers",
+        "subtracting integers",
+        "number line"
+      ]
+    }
   },
   {
     "id": "number-line-distance",
@@ -909,7 +1706,23 @@ const VVK_SIMULATIONS = [
     "viPath": "number-line-distance/index_vi.html",
     "enPath": "number-line-distance/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "đường thẳng số: khoảng cách",
+        "khoảng cách trên trục số",
+        "giá trị tuyệt đối",
+        "hiệu hai số",
+        "toạ độ"
+      ],
+      "en": [
+        "number line: distance",
+        "number line distance",
+        "absolute value",
+        "distance between points",
+        "number line"
+      ]
+    }
   },
   {
     "id": "number-line-integers",
@@ -929,7 +1742,25 @@ const VVK_SIMULATIONS = [
     "viPath": "number-line-integers/index_vi.html",
     "enPath": "number-line-integers/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "đường thẳng số: số nguyên",
+        "trục số nguyên",
+        "số nguyên âm",
+        "số nguyên dương",
+        "số đối",
+        "trục số"
+      ],
+      "en": [
+        "number line: integers",
+        "number line integers",
+        "negative numbers",
+        "integers",
+        "number line",
+        "absolute value"
+      ]
+    }
   },
   {
     "id": "fourier-making-waves",
@@ -949,7 +1780,26 @@ const VVK_SIMULATIONS = [
     "viPath": "fourier-making-waves/index_vi.html",
     "enPath": "fourier-making-waves/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "fourier: tổng hợp sóng",
+        "chuỗi fourier",
+        "tổng hợp sóng",
+        "sóng hài",
+        "dao động điều hòa",
+        "âm sắc"
+      ],
+      "en": [
+        "fourier: making waves",
+        "fourier",
+        "wave superposition",
+        "harmonics",
+        "sine waves",
+        "sound synthesis",
+        "wave making"
+      ]
+    }
   },
   {
     "id": "wave-interference",
@@ -970,7 +1820,27 @@ const VVK_SIMULATIONS = [
     "viPath": "wave-interference/index_vi.html",
     "enPath": "wave-interference/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "giao thoa sóng",
+        "giao thoa",
+        "nhiễu xạ",
+        "sóng nước",
+        "sóng âm",
+        "giao thoa ánh sáng",
+        "khe young"
+      ],
+      "en": [
+        "wave interference",
+        "interference",
+        "diffraction",
+        "double slit",
+        "water waves",
+        "sound waves",
+        "light waves"
+      ]
+    }
   },
   {
     "id": "area-model-introduction",
@@ -990,7 +1860,23 @@ const VVK_SIMULATIONS = [
     "viPath": "area-model-introduction/index_vi.html",
     "enPath": "area-model-introduction/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "giới thiệu mô hình diện tích",
+        "mô hình diện tích",
+        "hình chữ nhật",
+        "phép nhân diện tích",
+        "chiều dài chiều rộng"
+      ],
+      "en": [
+        "area model introduction",
+        "area model",
+        "rectangles",
+        "multiplication",
+        "dimensions"
+      ]
+    }
   },
   {
     "id": "function-builder",
@@ -1010,7 +1896,24 @@ const VVK_SIMULATIONS = [
     "viPath": "function-builder/index_vi.html",
     "enPath": "function-builder/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "hàm số",
+        "máy xây dựng hàm số",
+        "hàm số f(x)",
+        "đầu vào đầu ra",
+        "quy tắc hàm",
+        "ánh xạ"
+      ],
+      "en": [
+        "function builder",
+        "functions",
+        "input output",
+        "function machine",
+        "domain and range"
+      ]
+    }
   },
   {
     "id": "function-builder-basics",
@@ -1030,7 +1933,22 @@ const VVK_SIMULATIONS = [
     "viPath": "function-builder-basics/index_vi.html",
     "enPath": "function-builder-basics/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "hàm số: phần cơ bản",
+        "hàm số cơ bản",
+        "quy tắc số học",
+        "đầu vào đầu ra"
+      ],
+      "en": [
+        "function builder: basics",
+        "function builder basics",
+        "simple functions",
+        "input and output",
+        "patterns"
+      ]
+    }
   },
   {
     "id": "greenhouse-effect",
@@ -1050,7 +1968,29 @@ const VVK_SIMULATIONS = [
     "viPath": "greenhouse-effect/index_vi.html",
     "enPath": "greenhouse-effect/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "trái đất",
+        "hiệu ứng nhà kính",
+        "khí quyển",
+        "biến đổi khí hậu",
+        "nóng lên toàn cầu",
+        "bức xạ nhiệt",
+        "hồng ngoại",
+        "môi trường"
+      ],
+      "en": [
+        "earth",
+        "greenhouse effect",
+        "atmosphere",
+        "climate change",
+        "global warming",
+        "infrared",
+        "greenhouse gases",
+        "environment"
+      ]
+    }
   },
   {
     "id": "molecule-shapes",
@@ -1070,7 +2010,23 @@ const VVK_SIMULATIONS = [
     "viPath": "molecule-shapes/index_vi.html",
     "enPath": "molecule-shapes/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "hình dạng phân tử",
+        "cấu trúc không gian phân tử",
+        "thuyết vsepr",
+        "góc liên kết",
+        "liên kết hóa học"
+      ],
+      "en": [
+        "molecule shapes",
+        "vsepr theory",
+        "molecular geometry",
+        "electron geometry",
+        "bond angle"
+      ]
+    }
   },
   {
     "id": "molecule-shapes-basics",
@@ -1090,7 +2046,23 @@ const VVK_SIMULATIONS = [
     "viPath": "molecule-shapes-basics/index_vi.html",
     "enPath": "molecule-shapes-basics/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "hình dạng phân tử: phần cơ bản",
+        "hình dạng phân tử cơ bản",
+        "cấu trúc phân tử",
+        "góc liên kết",
+        "liên kết cộng hóa trị"
+      ],
+      "en": [
+        "molecule shapes: basics",
+        "molecule shapes basics",
+        "molecular geometry",
+        "bond angle",
+        "electron pairs"
+      ]
+    }
   },
   {
     "id": "least-squares-regression",
@@ -1110,7 +2082,25 @@ const VVK_SIMULATIONS = [
     "viPath": "least-squares-regression/index_vi.html",
     "enPath": "least-squares-regression/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "hồi quy bình phương cực tiểu",
+        "hồi quy bình phương tối thiểu",
+        "đường hồi quy",
+        "thống kê",
+        "hệ số tương quan r",
+        "sai số"
+      ],
+      "en": [
+        "least-squares regression",
+        "least squares regression",
+        "linear regression",
+        "correlation coefficient",
+        "residuals",
+        "statistics"
+      ]
+    }
   },
   {
     "id": "john-travoltage",
@@ -1130,7 +2120,24 @@ const VVK_SIMULATIONS = [
     "viPath": "john-travoltage/index_vi.html",
     "enPath": "john-travoltage/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "tĩnh điện",
+        "phóng điện",
+        "điện tích",
+        "ma sát tĩnh điện",
+        "john travoltage"
+      ],
+      "en": [
+        "static electricity",
+        "charge",
+        "spark",
+        "electric discharge",
+        "friction",
+        "john travoltage"
+      ]
+    }
   },
   {
     "id": "bending-light",
@@ -1151,7 +2158,30 @@ const VVK_SIMULATIONS = [
     "viPath": "bending-light/index_vi.html",
     "enPath": "bending-light/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "khúc xạ",
+        "khúc xạ ánh sáng",
+        "phản xạ",
+        "chiết suất",
+        "lăng kính",
+        "định luật snell",
+        "ánh sáng",
+        "quang học",
+        "quang hình"
+      ],
+      "en": [
+        "refraction",
+        "bending light",
+        "reflection",
+        "index of refraction",
+        "snell's law",
+        "prism",
+        "light",
+        "optics"
+      ]
+    }
   },
   {
     "id": "normal-modes",
@@ -1171,7 +2201,23 @@ const VVK_SIMULATIONS = [
     "viPath": "normal-modes/index_vi.html",
     "enPath": "normal-modes/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "kiểu chuẩn tắc",
+        "dao động điều hòa đa vật",
+        "mode dao động",
+        "tần số riêng",
+        "hệ dao động"
+      ],
+      "en": [
+        "normal modes",
+        "coupled oscillators",
+        "natural frequency",
+        "vibrations",
+        "eigenmodes"
+      ]
+    }
   },
   {
     "id": "gravity-force-lab",
@@ -1192,7 +2238,23 @@ const VVK_SIMULATIONS = [
     "viPath": "gravity-force-lab/index_vi.html",
     "enPath": "gravity-force-lab/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "lực hấp dẫn",
+        "định luật vạn vật hấp dẫn",
+        "hấp dẫn newton",
+        "khối lượng",
+        "khoảng cách"
+      ],
+      "en": [
+        "gravity force lab",
+        "gravitational force",
+        "newton's law of gravitation",
+        "mass",
+        "distance"
+      ]
+    }
   },
   {
     "id": "gravity-and-orbits",
@@ -1212,7 +2274,32 @@ const VVK_SIMULATIONS = [
     "viPath": "gravity-and-orbits/index_vi.html",
     "enPath": "gravity-and-orbits/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "lực hấp dẫn và quỹ đạo",
+        "trái đất",
+        "mặt trời",
+        "mặt trăng",
+        "quỹ đạo",
+        "lực hấp dẫn",
+        "vệ tinh",
+        "vũ trụ",
+        "thiên văn"
+      ],
+      "en": [
+        "gravity and orbits",
+        "earth",
+        "sun",
+        "moon",
+        "orbit",
+        "gravity",
+        "satellite",
+        "space",
+        "astronomy",
+        "gravitational force"
+      ]
+    }
   },
   {
     "id": "gravity-force-lab-basics",
@@ -1232,7 +2319,23 @@ const VVK_SIMULATIONS = [
     "viPath": "gravity-force-lab-basics/index_vi.html",
     "enPath": "gravity-force-lab-basics/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "lực hấp dẫn: phần cơ bản",
+        "lực hấp dẫn cơ bản",
+        "hấp dẫn",
+        "khối lượng",
+        "hút nhau"
+      ],
+      "en": [
+        "gravity force lab: basics",
+        "gravity force basics",
+        "gravity",
+        "gravitational attraction",
+        "mass"
+      ]
+    }
   },
   {
     "id": "forces-and-motion-basics",
@@ -1253,7 +2356,29 @@ const VVK_SIMULATIONS = [
     "viPath": "forces-and-motion-basics/index_vi.html",
     "enPath": "forces-and-motion-basics/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "lực và chuyển động: phần cơ bản",
+        "lực và chuyển động",
+        "định luật newton",
+        "ma sát",
+        "gia tốc",
+        "vận tốc",
+        "hợp lực",
+        "kéo đẩy"
+      ],
+      "en": [
+        "forces and motion: basics",
+        "forces and motion",
+        "net force",
+        "friction",
+        "acceleration",
+        "velocity",
+        "newton's laws",
+        "motion"
+      ]
+    }
   },
   {
     "id": "friction",
@@ -1274,7 +2399,23 @@ const VVK_SIMULATIONS = [
     "viPath": "friction/index_vi.html",
     "enPath": "friction/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "ma sát",
+        "lực ma sát",
+        "nhiệt học",
+        "ma sát bề mặt",
+        "nguyên tử ma sát"
+      ],
+      "en": [
+        "friction",
+        "frictional force",
+        "thermal energy",
+        "atomic friction",
+        "surface roughness"
+      ]
+    }
   },
   {
     "id": "generator",
@@ -1294,7 +2435,23 @@ const VVK_SIMULATIONS = [
     "viPath": "generator/index_vi.html",
     "enPath": "generator/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "máy phát điện",
+        "cảm ứng điện từ",
+        "năng lượng cơ thành điện",
+        "từ trường",
+        "dòng điện"
+      ],
+      "en": [
+        "generator",
+        "electromagnetic induction",
+        "turbine",
+        "magnetic field",
+        "ac current"
+      ]
+    }
   },
   {
     "id": "calculus-grapher",
@@ -1314,7 +2471,30 @@ const VVK_SIMULATIONS = [
     "viPath": "calculus-grapher/index_vi.html",
     "enPath": "calculus-grapher/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "máy vẽ đồ thị vi tích phân",
+        "đồ thị",
+        "giải tích",
+        "đạo hàm",
+        "tích phân",
+        "hàm số",
+        "tiếp tuyến",
+        "diện tích dưới đường cong",
+        "vi tích phân"
+      ],
+      "en": [
+        "calculus grapher",
+        "calculus",
+        "derivatives",
+        "integrals",
+        "graph",
+        "functions",
+        "tangent line",
+        "area under curve"
+      ]
+    }
   },
   {
     "id": "density",
@@ -1334,7 +2514,25 @@ const VVK_SIMULATIONS = [
     "viPath": "density/index_vi.html",
     "enPath": "density/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "mật độ",
+        "khối lượng riêng",
+        "thể tích",
+        "khối lượng",
+        "chìm nổi",
+        "d=m/v"
+      ],
+      "en": [
+        "density",
+        "mass",
+        "volume",
+        "floating and sinking",
+        "density blocks",
+        "d=m/v"
+      ]
+    }
   },
   {
     "id": "models-of-the-hydrogen-atom",
@@ -1354,7 +2552,26 @@ const VVK_SIMULATIONS = [
     "viPath": "models-of-the-hydrogen-atom/index_vi.html",
     "enPath": "models-of-the-hydrogen-atom/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "mô hình nguyên tử hydrogen",
+        "mô hình nguyên tử hydro",
+        "mẫu bohr",
+        "de broglie",
+        "quang phổ hydro",
+        "mức năng lượng",
+        "lượng tử"
+      ],
+      "en": [
+        "models of the hydrogen atom",
+        "bohr model",
+        "de broglie",
+        "hydrogen spectrum",
+        "energy levels",
+        "quantum mechanics"
+      ]
+    }
   },
   {
     "id": "magnet-and-compass",
@@ -1375,7 +2592,26 @@ const VVK_SIMULATIONS = [
     "viPath": "magnet-and-compass/index_vi.html",
     "enPath": "magnet-and-compass/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "nam châm và la bàn",
+        "nam châm",
+        "la bàn",
+        "từ trường",
+        "đường sức từ",
+        "cực bắc nam",
+        "từ học"
+      ],
+      "en": [
+        "magnet and compass",
+        "magnetic field",
+        "compass",
+        "poles",
+        "earth magnet",
+        "magnetism"
+      ]
+    }
   },
   {
     "id": "magnets-and-electromagnets",
@@ -1395,7 +2631,25 @@ const VVK_SIMULATIONS = [
     "viPath": "magnets-and-electromagnets/index_vi.html",
     "enPath": "magnets-and-electromagnets/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "nam châm và nam châm điện",
+        "nam châm điện",
+        "nam châm vĩnh cửu",
+        "từ trường",
+        "cuộn dây",
+        "dòng điện tạo từ trường"
+      ],
+      "en": [
+        "magnets and electromagnets",
+        "electromagnet",
+        "magnetic field",
+        "coil",
+        "current",
+        "poles"
+      ]
+    }
   },
   {
     "id": "energy-forms-and-changes",
@@ -1416,7 +2670,28 @@ const VVK_SIMULATIONS = [
     "viPath": "energy-forms-and-changes/index_vi.html",
     "enPath": "energy-forms-and-changes/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "năng lượng: các dạng và sự chuyển hoá",
+        "các dạng năng lượng",
+        "chuyển hóa năng lượng",
+        "nhiệt năng",
+        "quang năng",
+        "hóa năng",
+        "cơ năng",
+        "bảo toàn năng lượng"
+      ],
+      "en": [
+        "energy forms and changes",
+        "energy conservation",
+        "thermal energy",
+        "mechanical",
+        "electrical",
+        "chemical",
+        "light"
+      ]
+    }
   },
   {
     "id": "neuron",
@@ -1436,7 +2711,28 @@ const VVK_SIMULATIONS = [
     "viPath": "neuron/index_vi.html",
     "enPath": "neuron/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "tế bào thần kinh (neuron)",
+        "nơron",
+        "tế bào thần kinh",
+        "điện thế hoạt động",
+        "synapse",
+        "xung thần kinh",
+        "kênh ion",
+        "natri kali"
+      ],
+      "en": [
+        "neuron",
+        "action potential",
+        "nerve cell",
+        "synapse",
+        "nerve impulse",
+        "ion channels",
+        "depolarization"
+      ]
+    }
   },
   {
     "id": "concentration",
@@ -1456,7 +2752,28 @@ const VVK_SIMULATIONS = [
     "viPath": "concentration/index_vi.html",
     "enPath": "concentration/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "nồng độ",
+        "dung dịch",
+        "chất tan",
+        "dung môi",
+        "đậm đặc",
+        "pha loãng",
+        "bão hòa",
+        "mol"
+      ],
+      "en": [
+        "concentration",
+        "solutions",
+        "solute",
+        "solvent",
+        "saturation",
+        "dilution",
+        "moles"
+      ]
+    }
   },
   {
     "id": "molarity",
@@ -1476,7 +2793,27 @@ const VVK_SIMULATIONS = [
     "viPath": "molarity/index_vi.html",
     "enPath": "molarity/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "nồng độ mol",
+        "molar",
+        "dung dịch",
+        "mol",
+        "thể tích",
+        "chất tan",
+        "đậm đặc"
+      ],
+      "en": [
+        "molarity",
+        "moles",
+        "liters",
+        "concentration",
+        "solute",
+        "solution",
+        "volume"
+      ]
+    }
   },
   {
     "id": "projectile-sampling-distributions",
@@ -1496,7 +2833,24 @@ const VVK_SIMULATIONS = [
     "viPath": "projectile-sampling-distributions/index_vi.html",
     "enPath": "projectile-sampling-distributions/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "phân bố mẫu của đạn tử",
+        "phân bố mẫu",
+        "thống kê",
+        "định lý giới hạn trung tâm",
+        "chọn mẫu ngẫu nhiên",
+        "độ lệch chuẩn"
+      ],
+      "en": [
+        "projectile sampling distributions",
+        "sampling distribution",
+        "central limit theorem",
+        "sample mean",
+        "statistics"
+      ]
+    }
   },
   {
     "id": "fraction-matcher",
@@ -1516,7 +2870,22 @@ const VVK_SIMULATIONS = [
     "viPath": "fraction-matcher/index_vi.html",
     "enPath": "fraction-matcher/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "phân số",
+        "ghép cặp phân số",
+        "trò chơi phân số",
+        "phân số tương đương",
+        "luyện tập phân số"
+      ],
+      "en": [
+        "fraction matcher",
+        "matching fractions",
+        "fraction game",
+        "equivalent fractions"
+      ]
+    }
   },
   {
     "id": "fractions-equality",
@@ -1536,7 +2905,23 @@ const VVK_SIMULATIONS = [
     "viPath": "fractions-equality/index_vi.html",
     "enPath": "fractions-equality/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "phân số: đẳng thức",
+        "phân số bằng nhau",
+        "đẳng thức phân số",
+        "quy đồng phân số",
+        "rút gọn phân số"
+      ],
+      "en": [
+        "fractions: equality",
+        "fractions equality",
+        "equivalent fractions",
+        "fraction comparison",
+        "simplifying fractions"
+      ]
+    }
   },
   {
     "id": "fractions-mixed-numbers",
@@ -1556,7 +2941,23 @@ const VVK_SIMULATIONS = [
     "viPath": "fractions-mixed-numbers/index_vi.html",
     "enPath": "fractions-mixed-numbers/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "phân số: hỗn số",
+        "hỗn số",
+        "phân số lớn hơn 1",
+        "phân số",
+        "số nguyên và phân số"
+      ],
+      "en": [
+        "fractions: mixed numbers",
+        "fractions mixed numbers",
+        "mixed numbers",
+        "improper fractions",
+        "fractions"
+      ]
+    }
   },
   {
     "id": "fractions-intro",
@@ -1576,7 +2977,27 @@ const VVK_SIMULATIONS = [
     "viPath": "fractions-intro/index_vi.html",
     "enPath": "fractions-intro/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "phân số: phần giới thiệu",
+        "phân số",
+        "làm quen phân số",
+        "tử số",
+        "mẫu số",
+        "phần chia",
+        "hình học phân số"
+      ],
+      "en": [
+        "fractions: intro",
+        "fractions intro",
+        "fractions",
+        "numerator",
+        "denominator",
+        "parts of a whole",
+        "visual fractions"
+      ]
+    }
   },
   {
     "id": "molecules-and-light",
@@ -1597,7 +3018,25 @@ const VVK_SIMULATIONS = [
     "viPath": "molecules-and-light/index_vi.html",
     "enPath": "molecules-and-light/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "phân tử và ánh sáng",
+        "bức xạ điện từ",
+        "hấp thụ photon",
+        "dao động phân tử",
+        "quang phổ phân tử"
+      ],
+      "en": [
+        "molecules and light",
+        "photons",
+        "molecular absorption",
+        "infrared",
+        "visible",
+        "ultraviolet",
+        "microwave"
+      ]
+    }
   },
   {
     "id": "area-model-multiplication",
@@ -1617,7 +3056,22 @@ const VVK_SIMULATIONS = [
     "viPath": "area-model-multiplication/index_vi.html",
     "enPath": "area-model-multiplication/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "phép nhân với mô hình diện tích",
+        "phép nhân mô hình diện tích",
+        "nhân đa chữ số",
+        "mô hình diện tích",
+        "tích số"
+      ],
+      "en": [
+        "area model multiplication",
+        "multiplication",
+        "partial products",
+        "area model"
+      ]
+    }
   },
   {
     "id": "projectile-data-lab",
@@ -1637,7 +3091,24 @@ const VVK_SIMULATIONS = [
     "viPath": "projectile-data-lab/index_vi.html",
     "enPath": "projectile-data-lab/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "phòng thí nghiệm đạn tử",
+        "thí nghiệm đạn tử",
+        "chuyển động ném",
+        "thu thập dữ liệu",
+        "vận tốc ban đầu",
+        "quỹ đạo ném"
+      ],
+      "en": [
+        "projectile data lab",
+        "projectile motion",
+        "data collection",
+        "launch velocity",
+        "trajectory"
+      ]
+    }
   },
   {
     "id": "faradays-electromagnetic-lab",
@@ -1658,7 +3129,27 @@ const VVK_SIMULATIONS = [
     "viPath": "faradays-electromagnetic-lab/index_vi.html",
     "enPath": "faradays-electromagnetic-lab/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "phòng thí nghiệm điện từ faraday",
+        "phòng thí nghiệm faraday",
+        "điện từ học",
+        "máy phát điện",
+        "nam châm điện",
+        "biến áp",
+        "cảm ứng"
+      ],
+      "en": [
+        "faraday's electromagnetic lab",
+        "faraday's lab",
+        "electromagnet",
+        "generator",
+        "transformer",
+        "pickup coil",
+        "induction"
+      ]
+    }
   },
   {
     "id": "geometric-optics",
@@ -1679,7 +3170,31 @@ const VVK_SIMULATIONS = [
     "viPath": "geometric-optics/index_vi.html",
     "enPath": "geometric-optics/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "quang hình",
+        "quang hình học",
+        "thấu kính hội tụ",
+        "thấu kính phân kỳ",
+        "tiêu cự",
+        "ảnh thật",
+        "ảnh ảo",
+        "quang học",
+        "khúc xạ"
+      ],
+      "en": [
+        "geometric optics",
+        "optics",
+        "lenses",
+        "converging lens",
+        "diverging lens",
+        "focal length",
+        "real image",
+        "virtual image",
+        "refraction"
+      ]
+    }
   },
   {
     "id": "geometric-optics-basics",
@@ -1699,7 +3214,26 @@ const VVK_SIMULATIONS = [
     "viPath": "geometric-optics-basics/index_vi.html",
     "enPath": "geometric-optics-basics/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "quang hình: phần cơ bản",
+        "quang hình cơ bản",
+        "thấu kính",
+        "ánh sáng",
+        "tiêu điểm",
+        "quang học"
+      ],
+      "en": [
+        "geometric optics: basics",
+        "geometric optics basics",
+        "lenses",
+        "optics",
+        "light",
+        "focal point",
+        "magnification"
+      ]
+    }
   },
   {
     "id": "blackbody-spectrum",
@@ -1719,7 +3253,27 @@ const VVK_SIMULATIONS = [
     "viPath": "blackbody-spectrum/index_vi.html",
     "enPath": "blackbody-spectrum/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "quang phổ của thể đen",
+        "quang phổ thể đen",
+        "bức xạ nhiệt",
+        "định luật wien",
+        "định luật planck",
+        "nhiệt độ",
+        "quang phổ bức xạ"
+      ],
+      "en": [
+        "blackbody spectrum",
+        "thermal radiation",
+        "wien's law",
+        "planck's constant",
+        "wavelength",
+        "temperature",
+        "sunlight"
+      ]
+    }
   },
   {
     "id": "proportion-playground",
@@ -1739,7 +3293,23 @@ const VVK_SIMULATIONS = [
     "viPath": "proportion-playground/index_vi.html",
     "enPath": "proportion-playground/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "sân chơi tỷ lệ",
+        "tỉ lệ thức",
+        "đại lượng tỉ lệ",
+        "tỉ số",
+        "bài toán tỉ lệ"
+      ],
+      "en": [
+        "proportion playground",
+        "proportions",
+        "ratios",
+        "scaling",
+        "direct variation"
+      ]
+    }
   },
   {
     "id": "number-compare",
@@ -1758,7 +3328,22 @@ const VVK_SIMULATIONS = [
     "viPath": "number-compare/index_vi.html",
     "enPath": "number-compare/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "so sánh số",
+        "lớn hơn nhỏ hơn",
+        "dấu so sánh",
+        "thứ tự số"
+      ],
+      "en": [
+        "number compare",
+        "greater than",
+        "less than",
+        "comparison",
+        "counting"
+      ]
+    }
   },
   {
     "id": "waves-intro",
@@ -1779,7 +3364,30 @@ const VVK_SIMULATIONS = [
     "viPath": "waves-intro/index_vi.html",
     "enPath": "waves-intro/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "sóng",
+        "sóng cơ",
+        "sóng nước",
+        "sóng âm",
+        "sóng ánh sáng",
+        "tần số",
+        "bước sóng",
+        "biên độ"
+      ],
+      "en": [
+        "waves intro",
+        "waves",
+        "wave intro",
+        "frequency",
+        "wavelength",
+        "amplitude",
+        "water waves",
+        "sound waves",
+        "light waves"
+      ]
+    }
   },
   {
     "id": "wave-on-a-string",
@@ -1799,7 +3407,29 @@ const VVK_SIMULATIONS = [
     "viPath": "wave-on-a-string/index_vi.html",
     "enPath": "wave-on-a-string/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "sóng trên một sợi dây",
+        "sóng trên dây",
+        "sóng dừng",
+        "tần số",
+        "bước sóng",
+        "biên độ",
+        "dao động",
+        "sức căng dây"
+      ],
+      "en": [
+        "wave on a string",
+        "standing waves",
+        "frequency",
+        "wavelength",
+        "amplitude",
+        "tension",
+        "nodes",
+        "antinodes"
+      ]
+    }
   },
   {
     "id": "arithmetic",
@@ -1819,7 +3449,25 @@ const VVK_SIMULATIONS = [
     "viPath": "arithmetic/index_vi.html",
     "enPath": "arithmetic/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "số học",
+        "phép cộng",
+        "phép nhân",
+        "phép chia",
+        "bảng cửu chương",
+        "tính nhẩm"
+      ],
+      "en": [
+        "arithmetic",
+        "addition",
+        "multiplication",
+        "division",
+        "math facts",
+        "mental math"
+      ]
+    }
   },
   {
     "id": "area-model-decimals",
@@ -1839,7 +3487,22 @@ const VVK_SIMULATIONS = [
     "viPath": "area-model-decimals/index_vi.html",
     "enPath": "area-model-decimals/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "số thập phân với mô hình diện tích",
+        "số thập phân mô hình diện tích",
+        "phép nhân số thập phân",
+        "phần mười phần trăm"
+      ],
+      "en": [
+        "area model decimals",
+        "decimal multiplication",
+        "tenths",
+        "hundredths",
+        "decimals"
+      ]
+    }
   },
   {
     "id": "diffusion",
@@ -1859,7 +3522,24 @@ const VVK_SIMULATIONS = [
     "viPath": "diffusion/index_vi.html",
     "enPath": "diffusion/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "sự khuếch tán",
+        "khuếch tán",
+        "sự khuếch tán phân tử",
+        "chuyển động brown",
+        "nồng độ",
+        "nhiệt độ khuếch tán"
+      ],
+      "en": [
+        "diffusion",
+        "molecular diffusion",
+        "brownian motion",
+        "concentration gradient",
+        "thermal motion"
+      ]
+    }
   },
   {
     "id": "buoyancy",
@@ -1879,7 +3559,25 @@ const VVK_SIMULATIONS = [
     "viPath": "buoyancy/index_vi.html",
     "enPath": "buoyancy/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "lực đẩy archimedes",
+        "sự nổi",
+        "khối lượng riêng",
+        "chất lưu",
+        "chìm nổi",
+        "thể tích chiếm chỗ"
+      ],
+      "en": [
+        "buoyancy",
+        "archimedes principle",
+        "density",
+        "floating and sinking",
+        "displaced volume",
+        "fluids"
+      ]
+    }
   },
   {
     "id": "buoyancy-basics",
@@ -1899,7 +3597,24 @@ const VVK_SIMULATIONS = [
     "viPath": "buoyancy-basics/index_vi.html",
     "enPath": "buoyancy-basics/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "sự nổi: phần cơ bản",
+        "sự nổi cơ bản",
+        "lực đẩy archimedes",
+        "chìm nổi",
+        "khối lượng riêng vật"
+      ],
+      "en": [
+        "buoyancy: basics",
+        "buoyancy basics",
+        "floating",
+        "sinking",
+        "archimedes principle",
+        "density"
+      ]
+    }
   },
   {
     "id": "rutherford-scattering",
@@ -1919,7 +3634,23 @@ const VVK_SIMULATIONS = [
     "viPath": "rutherford-scattering/index_vi.html",
     "enPath": "rutherford-scattering/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "tán xạ rutherford",
+        "hạt alpha",
+        "hạt nhân nguyên tử",
+        "thí nghiệm lá vàng",
+        "cấu tạo nguyên tử"
+      ],
+      "en": [
+        "rutherford scattering",
+        "alpha particles",
+        "atomic nucleus",
+        "gold foil experiment",
+        "nuclear atom"
+      ]
+    }
   },
   {
     "id": "build-a-nucleus",
@@ -1939,7 +3670,25 @@ const VVK_SIMULATIONS = [
     "viPath": "build-a-nucleus/index_vi.html",
     "enPath": "build-a-nucleus/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "tạo dựng hạt nhân",
+        "hạt nhân",
+        "phân rã phóng xạ",
+        "độ bền hạt nhân",
+        "proton neutron",
+        "đồng vị"
+      ],
+      "en": [
+        "build a nucleus",
+        "nuclear physics",
+        "isotopes",
+        "radioactivity",
+        "nuclear stability",
+        "protons and neutrons"
+      ]
+    }
   },
   {
     "id": "build-an-atom",
@@ -1959,7 +3708,32 @@ const VVK_SIMULATIONS = [
     "viPath": "build-an-atom/index_vi.html",
     "enPath": "build-an-atom/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "tạo dựng nguyên tử",
+        "nguyên tử",
+        "proton",
+        "neutron",
+        "electron",
+        "hạt nhân",
+        "số khối",
+        "điện tích",
+        "đồng vị",
+        "bảng tuần hoàn"
+      ],
+      "en": [
+        "build an atom",
+        "atomic structure",
+        "protons",
+        "neutrons",
+        "electrons",
+        "mass number",
+        "charge",
+        "isotopes",
+        "periodic table"
+      ]
+    }
   },
   {
     "id": "build-a-molecule",
@@ -1979,7 +3753,26 @@ const VVK_SIMULATIONS = [
     "viPath": "build-a-molecule/index_vi.html",
     "enPath": "build-a-molecule/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "tạo dựng phân tử",
+        "tạo phân tử",
+        "phân tử",
+        "nguyên tử",
+        "liên kết hóa học",
+        "công thức hóa học",
+        "mô hình phân tử"
+      ],
+      "en": [
+        "build a molecule",
+        "molecules",
+        "atoms",
+        "chemical bonds",
+        "molecular formula",
+        "chemical compound"
+      ]
+    }
   },
   {
     "id": "make-a-ten",
@@ -1998,7 +3791,22 @@ const VVK_SIMULATIONS = [
     "viPath": "make-a-ten/index_vi.html",
     "enPath": "make-a-ten/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "tạo ra 10",
+        "tạo thành 10",
+        "khung 10",
+        "cộng nhẩm",
+        "bổ số 10"
+      ],
+      "en": [
+        "make a ten",
+        "ten frames",
+        "mental math",
+        "addition to 10"
+      ]
+    }
   },
   {
     "id": "build-a-fraction",
@@ -2018,7 +3826,22 @@ const VVK_SIMULATIONS = [
     "viPath": "build-a-fraction/index_vi.html",
     "enPath": "build-a-fraction/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "tạo ra một phân số",
+        "tạo phân số",
+        "xây dựng phân số",
+        "ghép phân số",
+        "tử số mẫu số"
+      ],
+      "en": [
+        "build a fraction",
+        "fraction puzzle",
+        "parts and wholes",
+        "fractions"
+      ]
+    }
   },
   {
     "id": "my-solar-system",
@@ -2039,7 +3862,31 @@ const VVK_SIMULATIONS = [
     "viPath": "my-solar-system/index_vi.html",
     "enPath": "my-solar-system/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "trái đất",
+        "hệ mặt trời",
+        "thái dương hệ",
+        "hành tinh",
+        "quỹ đạo",
+        "sao hỏa",
+        "sao mộc",
+        "vũ trụ",
+        "hấp dẫn"
+      ],
+      "en": [
+        "my solar system",
+        "earth",
+        "solar system",
+        "planets",
+        "orbit",
+        "celestial mechanics",
+        "space",
+        "gravity",
+        "astronomy"
+      ]
+    }
   },
   {
     "id": "ph-scale",
@@ -2059,7 +3906,29 @@ const VVK_SIMULATIONS = [
     "viPath": "ph-scale/index_vi.html",
     "enPath": "ph-scale/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "thang đo ph",
+        "ph",
+        "axit",
+        "bazơ",
+        "trung tính",
+        "nồng độ h+",
+        "dung dịch",
+        "chỉ thị"
+      ],
+      "en": [
+        "ph scale",
+        "ph",
+        "acid",
+        "base",
+        "neutral",
+        "hydrogen ion",
+        "concentration",
+        "solutions"
+      ]
+    }
   },
   {
     "id": "ph-scale-basics",
@@ -2079,7 +3948,29 @@ const VVK_SIMULATIONS = [
     "viPath": "ph-scale-basics/index_vi.html",
     "enPath": "ph-scale-basics/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "thang đo ph: phần cơ bản",
+        "thang đo ph cơ bản",
+        "ph",
+        "axit",
+        "bazơ",
+        "nước",
+        "chất lỏng",
+        "độ chua"
+      ],
+      "en": [
+        "ph scale: basics",
+        "ph scale basics",
+        "ph",
+        "acid",
+        "base",
+        "water",
+        "liquids",
+        "acidity"
+      ]
+    }
   },
   {
     "id": "color-vision",
@@ -2100,7 +3991,26 @@ const VVK_SIMULATIONS = [
     "viPath": "color-vision/index_vi.html",
     "enPath": "color-vision/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "thị giác màu",
+        "màu sắc",
+        "ánh sáng",
+        "màu rgb",
+        "mắt người",
+        "quang phổ"
+      ],
+      "en": [
+        "color vision",
+        "color",
+        "light",
+        "rgb",
+        "perception",
+        "wavelength",
+        "optics"
+      ]
+    }
   },
   {
     "id": "quantum-measurement",
@@ -2120,7 +4030,22 @@ const VVK_SIMULATIONS = [
     "viPath": "quantum-measurement/index_vi.html",
     "enPath": "quantum-measurement/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "đo đạc lượng tử",
+        "thí nghiệm lượng tử",
+        "trạng thái lượng tử",
+        "hàm sóng",
+        "bất định"
+      ],
+      "en": [
+        "quantum measurement",
+        "quantum states",
+        "wavefunction collapse",
+        "uncertainty principle"
+      ]
+    }
   },
   {
     "id": "gas-properties",
@@ -2141,7 +4066,30 @@ const VVK_SIMULATIONS = [
     "viPath": "gas-properties/index_vi.html",
     "enPath": "gas-properties/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "tính chất của chất khí",
+        "chất khí",
+        "khí lý tưởng",
+        "định luật khí",
+        "áp suất khí",
+        "nhiệt độ",
+        "thể tích",
+        "pv=nrt",
+        "thuyết động học phân tử"
+      ],
+      "en": [
+        "gas properties",
+        "ideal gas",
+        "pressure",
+        "volume",
+        "temperature",
+        "pv=nrt",
+        "kinetic theory",
+        "gas laws"
+      ]
+    }
   },
   {
     "id": "states-of-matter",
@@ -2162,7 +4110,29 @@ const VVK_SIMULATIONS = [
     "viPath": "states-of-matter/index_vi.html",
     "enPath": "states-of-matter/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "trạng thái của vật chất",
+        "trạng thái vật chất",
+        "rắn lỏng khí",
+        "chuyển thể",
+        "nóng chảy",
+        "sôi",
+        "ngưng tụ",
+        "áp suất nhiệt độ",
+        "giản đồ pha"
+      ],
+      "en": [
+        "states of matter",
+        "solid liquid gas",
+        "phase changes",
+        "melting",
+        "boiling",
+        "condensation",
+        "phase diagram"
+      ]
+    }
   },
   {
     "id": "states-of-matter-basics",
@@ -2182,7 +4152,23 @@ const VVK_SIMULATIONS = [
     "viPath": "states-of-matter-basics/index_vi.html",
     "enPath": "states-of-matter-basics/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "trạng thái của vật chất: phần cơ bản",
+        "trạng thái vật chất cơ bản",
+        "rắn lỏng khí",
+        "chuyển trạng thái",
+        "nhiệt độ"
+      ],
+      "en": [
+        "states of matter: basics",
+        "states of matter basics",
+        "solid liquid gas",
+        "phase change",
+        "heating cooling"
+      ]
+    }
   },
   {
     "id": "mean-share-and-balance",
@@ -2202,7 +4188,24 @@ const VVK_SIMULATIONS = [
     "viPath": "mean-share-and-balance/index_vi.html",
     "enPath": "mean-share-and-balance/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "trung bình: phân chia và cân bằng",
+        "trung bình cộng",
+        "phân chia cân bằng",
+        "chia đều",
+        "số trung bình"
+      ],
+      "en": [
+        "mean: share and balance",
+        "mean share and balance",
+        "average",
+        "arithmetic mean",
+        "fair sharing",
+        "balance point"
+      ]
+    }
   },
   {
     "id": "center-and-variability",
@@ -2222,7 +4225,26 @@ const VVK_SIMULATIONS = [
     "viPath": "center-and-variability/index_vi.html",
     "enPath": "center-and-variability/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "trung tâm và độ biến thiên",
+        "số trung bình",
+        "trung vị",
+        "mốt",
+        "khoảng biến thiên",
+        "thống kê"
+      ],
+      "en": [
+        "center and variability",
+        "mean",
+        "median",
+        "mode",
+        "spread",
+        "box plot",
+        "statistics"
+      ]
+    }
   },
   {
     "id": "capacitor-lab-basics",
@@ -2242,7 +4264,27 @@ const VVK_SIMULATIONS = [
     "viPath": "capacitor-lab-basics/index_vi.html",
     "enPath": "capacitor-lab-basics/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "tụ điện: phần cơ bản",
+        "tụ điện cơ bản",
+        "điện dung",
+        "tích điện",
+        "bản tụ",
+        "hiệu điện thế",
+        "năng lượng điện trường"
+      ],
+      "en": [
+        "capacitor lab: basics",
+        "capacitor lab basics",
+        "capacitance",
+        "stored energy",
+        "plate area",
+        "plate separation",
+        "voltage"
+      ]
+    }
   },
   {
     "id": "quadrilateral",
@@ -2262,7 +4304,27 @@ const VVK_SIMULATIONS = [
     "viPath": "quadrilateral/index_vi.html",
     "enPath": "quadrilateral/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "tứ giác",
+        "hình vuông",
+        "hình chữ nhật",
+        "hình thoi",
+        "hình bình hành",
+        "hình thang",
+        "góc tứ giác"
+      ],
+      "en": [
+        "quadrilateral",
+        "parallelogram",
+        "rectangle",
+        "square",
+        "rhombus",
+        "trapezoid",
+        "angles"
+      ]
+    }
   },
   {
     "id": "atomic-interactions",
@@ -2282,7 +4344,23 @@ const VVK_SIMULATIONS = [
     "viPath": "atomic-interactions/index_vi.html",
     "enPath": "atomic-interactions/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "tương tác nguyên tử",
+        "thế lennard jones",
+        "lực liên kết",
+        "lực hút đẩy nguyên tử",
+        "thế năng tương tác"
+      ],
+      "en": [
+        "atomic interactions",
+        "lennard-jones potential",
+        "interatomic forces",
+        "potential energy",
+        "van der waals"
+      ]
+    }
   },
   {
     "id": "ratio-and-proportion",
@@ -2302,7 +4380,22 @@ const VVK_SIMULATIONS = [
     "viPath": "ratio-and-proportion/index_vi.html",
     "enPath": "ratio-and-proportion/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "tỷ số và tỷ lệ",
+        "đại lượng tỉ lệ thuận",
+        "bài toán tỉ lệ",
+        "phần trăm"
+      ],
+      "en": [
+        "ratio and proportion",
+        "ratios",
+        "proportions",
+        "rates",
+        "unit comparison"
+      ]
+    }
   },
   {
     "id": "unit-rates",
@@ -2322,7 +4415,23 @@ const VVK_SIMULATIONS = [
     "viPath": "unit-rates/index_vi.html",
     "enPath": "unit-rates/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "tỷ suất đơn vị",
+        "đơn giá",
+        "tỉ suất mua sắm",
+        "tốc độ km/h",
+        "bài toán thực tế"
+      ],
+      "en": [
+        "unit rates",
+        "unit price",
+        "rate of change",
+        "shopping math",
+        "speed rate"
+      ]
+    }
   },
   {
     "id": "collision-lab",
@@ -2343,7 +4452,25 @@ const VVK_SIMULATIONS = [
     "viPath": "collision-lab/index_vi.html",
     "enPath": "collision-lab/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "va chạm",
+        "động lượng",
+        "bảo toàn động lượng",
+        "va chạm đàn hồi",
+        "va chạm mềm",
+        "động năng"
+      ],
+      "en": [
+        "collision lab",
+        "momentum",
+        "conservation of momentum",
+        "elastic collision",
+        "inelastic collision",
+        "kinetic energy"
+      ]
+    }
   },
   {
     "id": "membrane-transport",
@@ -2363,7 +4490,28 @@ const VVK_SIMULATIONS = [
     "viPath": "membrane-transport/index_vi.html",
     "enPath": "membrane-transport/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "vận chuyển qua màng tế bào",
+        "màng tế bào",
+        "vận chuyển qua màng",
+        "khuếch tán",
+        "thẩm thấu",
+        "kênh protein",
+        "vận chuyển chủ động",
+        "thụ động"
+      ],
+      "en": [
+        "membrane transport",
+        "cell membrane",
+        "diffusion",
+        "osmosis",
+        "protein channels",
+        "active transport",
+        "passive transport"
+      ]
+    }
   },
   {
     "id": "curve-fitting",
@@ -2383,7 +4531,26 @@ const VVK_SIMULATIONS = [
     "viPath": "curve-fitting/index_vi.html",
     "enPath": "curve-fitting/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "vẽ đường cong thực nghiệm",
+        "vẽ đường cong",
+        "khớp dữ liệu",
+        "hồi quy",
+        "đường hồi quy",
+        "thực nghiệm",
+        "đồ thị hàm số"
+      ],
+      "en": [
+        "curve fitting",
+        "regression",
+        "data points",
+        "best fit line",
+        "statistics",
+        "polynomial fit"
+      ]
+    }
   },
   {
     "id": "trig-tour",
@@ -2403,7 +4570,27 @@ const VVK_SIMULATIONS = [
     "viPath": "trig-tour/index_vi.html",
     "enPath": "trig-tour/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "vòng tròn lượng giác",
+        "lượng giác",
+        "sin cos tan",
+        "góc lượng giác",
+        "radian độ",
+        "chu kỳ"
+      ],
+      "en": [
+        "trig tour",
+        "unit circle",
+        "trigonometry",
+        "sine",
+        "cosine",
+        "tangent",
+        "radians",
+        "angles"
+      ]
+    }
   },
   {
     "id": "number-play",
@@ -2422,7 +4609,22 @@ const VVK_SIMULATIONS = [
     "viPath": "number-play/index_vi.html",
     "enPath": "number-play/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "vui đùa với con số",
+        "vui cùng con số",
+        "đếm số lượng",
+        "chữ số",
+        "toán mầm non tiểu học"
+      ],
+      "en": [
+        "number play",
+        "counting",
+        "number recognition",
+        "early numbers"
+      ]
+    }
   },
   {
     "id": "quantum-coin-toss",
@@ -2442,7 +4644,21 @@ const VVK_SIMULATIONS = [
     "viPath": "quantum-coin-toss/index_vi.html",
     "enPath": "quantum-coin-toss/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "xác suất lượng tử",
+        "đồng xu lượng tử",
+        "chồng chập lượng tử",
+        "xác suất"
+      ],
+      "en": [
+        "quantum coin toss",
+        "quantum probability",
+        "superposition",
+        "coin flip"
+      ]
+    }
   },
   {
     "id": "plinko-probability",
@@ -2463,7 +4679,25 @@ const VVK_SIMULATIONS = [
     "viPath": "plinko-probability/index_vi.html",
     "enPath": "plinko-probability/index_en.html",
     "hasVi": true,
-    "hasEn": true
+    "hasEn": true,
+    "keywords": {
+      "vi": [
+        "xác suất plinko",
+        "phân phối xác suất",
+        "phân phối chuẩn",
+        "đường cong chuông",
+        "nhị thức",
+        "thống kê"
+      ],
+      "en": [
+        "plinko probability",
+        "probability distribution",
+        "bell curve",
+        "binomial distribution",
+        "randomness",
+        "statistics"
+      ]
+    }
   }
 ];
  
