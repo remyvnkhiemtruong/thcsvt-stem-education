@@ -25,5 +25,8 @@ In compliance with the CC BY 4.0 license requirement to indicate if changes were
 3. **Offline Packaging & Zero-Tracking Engine**:
    - Redundant duplicate builds and external online tracking scripts (Google Tag Manager) were cleaned or disabled (`?yotta=false`) to ensure 100% offline functionality without making background network calls.
 
+4. **School branding**:
+   - The THCS Vinh Thanh logo replaces the previous loading-screen and menu logos in both language editions. The simulation source and third-party notices remain documented here and in the individual builds.
+
 ### Disclaimer
 This portal is independently maintained for classroom teaching and learning. It is not officially endorsed by, affiliated with, or sponsored by PhET or the University of Colorado Boulder.
