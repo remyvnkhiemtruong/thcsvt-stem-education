@@ -3,7 +3,7 @@
  * Provides offline caching for portal app shell
  */
 
-const CACHE_NAME = 'thcsvt-stem-education-v4';
+const CACHE_NAME = 'thcsvt-stem-education-v5';
 const APP_SHELL = [
   './',
   './index.html',
