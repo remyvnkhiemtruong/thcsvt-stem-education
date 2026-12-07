@@ -206,9 +206,9 @@ body.kiosk-mode {
 }
 
 .brand-logo {
-  width: 44px;
-  height: 44px;
-  border-radius: var(--radius-full);
+  width: 48px;
+  height: 54px;
+  flex-shrink: 0;
   object-fit: contain;
   background-color: #ffffff;
   padding: 2px;
@@ -1215,7 +1215,9 @@ button:focus-visible, a:focus-visible {
 }
 
 .footer-logo {
-  border-radius: var(--radius-sm);
+  width: 40px;
+  height: 45px;
+  object-fit: contain;
   flex-shrink: 0;
 }
 

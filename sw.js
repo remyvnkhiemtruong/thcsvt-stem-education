@@ -3,7 +3,7 @@
  * Provides offline caching for portal app shell
  */
 
-const CACHE_NAME = 'thcsvt-stem-education-v3';
+const CACHE_NAME = 'thcsvt-stem-education-v4';
 const APP_SHELL = [
   './',
   './index.html',
@@ -11,7 +11,8 @@ const APP_SHELL = [
   './assets/css/styles.css',
   './assets/js/app.js',
   './assets/js/sims-data.js',
-  './assets/img/logo-thcs-vinh-thanh.png'
+  './assets/img/logo-thcs-vinh-thanh.png',
+  './assets/img/logo-thcs-vinh-thanh-full.webp'
 ];
 
 self.addEventListener('install', (e) => {
