@@ -1,81 +1,60 @@
-# VVK STEM Portal
+# THCSVT STEM Education
 
-Offline-first bilingual (**Vietnamese & English**) interactive STEM and Mathematics simulation portal featuring **120 PhET HTML5 simulations**, curated and packaged for **Vo Van Kiet High School**.
+Cổng học liệu tương tác Việt–Anh với **120 mô phỏng STEM và Toán học**. Giáo viên và học sinh có thể tìm bài theo chủ đề, chọn ngôn ngữ, rồi trình chiếu trên lớp hoặc sử dụng từ bộ tệp đã tải.
 
-- **Repository:** https://github.com/remyvnkhiemtruong/vvk-stem-portal
-- **Live Site:** https://remyvnkhiemtruong.github.io/vvk-stem-portal/
-- **Tech Stack:** HTML5, CSS3, Vanilla JavaScript, PWA (Service Worker), Node.js (local server & integrity checker)
-- **Author:** Truong Minh Khiem (`RemyVN`) · Vo Van Kiet High School
+[Mở cổng mô phỏng trên GitHub Pages](https://remyvnkhiemtruong.github.io/thcsvt-stem-education/)
 
----
+## Danh mục học liệu
 
-## Features
+| Môn | Số mô phỏng | Chủ đề tiêu biểu |
+| --- | ---: | --- |
+| Vật lý | 52 | Cơ học, điện từ, sóng, quang học và nhiệt học |
+| Toán học | 39 | Số học, phân số, đại số, đồ thị và xác suất |
+| Hóa học | 21 | Nguyên tử, phân tử, dung dịch, axit và bazơ |
+| Sinh học | 4 | Biểu hiện gen, màng tế bào, chọn lọc tự nhiên và nơron |
+| Trái Đất và không gian | 4 | Quỹ đạo, định luật Kepler, Hệ Mặt Trời và hiệu ứng nhà kính |
 
-- **100% Offline & Zero Tracking:** Runs directly from a local hard drive, USB flash drive (~1.08 GB), or classroom LAN with tracking disabled (`?yotta=false`).
-- **Bilingual Vietnamese / English:** Each simulation bundles independent Vietnamese (`index_vi.html`) and English (`index_en.html`) builds with instant language switching in both the portal and pop-up player.
-- **Smart Relevance Search:** Tokenized, accent-insensitive search across Vietnamese titles, English titles, and scientific concepts ranked by relevance.
-- **Subject & Grade Filtering:**
-  - **Physics (52):** Mechanics, Waves & Sound, Electricity & Magnetism, Optics, Thermodynamics & Quantum.
-  - **Mathematics (39):** Arithmetic, Fractions, Algebra, Graphing, Trigonometry, Probability & Statistics.
-  - **Chemistry (21):** Atomic Structure, Molecules, Solutions, Acids & Bases, States of Matter.
-  - **Biology (4):** Gene Expression, Cell Membrane, Natural Selection, Neurons.
-  - **Earth & Space (4):** Orbits, Greenhouse Effect, Kepler's Laws, Solar System.
-  - **Grade Levels:** Primary (1–5), Lower Secondary (6–9), Upper Secondary (10–12), University.
-- **Classroom & Projector Mode:** Fullscreen player, screenshot capture, and 3 visual themes (**Light**, **Dark**, **Projector High Contrast**).
-- **Personalization, Accessibility & PWA:** Bookmarks, Recently Played history, full keyboard navigation with focus traps, `prefers-reduced-motion`, and installable PWA (`manifest.json` + `sw.js`).
+Tìm kiếm theo tên hoặc khái niệm bằng tiếng Việt có dấu, không dấu hoặc tiếng Anh. Có thể lọc theo môn và cấp học, đánh dấu bài yêu thích và xem lại bài đã mở. Khi trình chiếu, bật giao diện tương phản cao hoặc mở mô phỏng toàn màn hình.
 
----
+## Sử dụng ngoại tuyến
 
-## Directory Structure
+Tải bộ tệp từ **Code → Download ZIP**, giải nén toàn bộ và mở `index.html` trong trình duyệt. Khi chép sang USB, giữ nguyên cấu trúc thư mục để các đường dẫn hoạt động.
 
-```text
-vvk-stem-portal/
-├── index.html                  # Main VVK STEM Portal interface
-├── manifest.json               # PWA manifest
-├── sw.js                       # Offline caching Service Worker
-├── assets/
-│   ├── css/styles.css          # Responsive themes (light/dark/projector) & a11y styles
-│   ├── js/sims-data.js         # Catalog metadata & bilingual keywords for 120 simulations
-│   ├── js/app.js               # Search ranking, filtering, modal player & bookmarks
-│   └── img/LogoVVK.png         # Optimized school logo (< 110 KB)
-├── scripts/
-│   ├── check-catalog.js        # Automated catalog & file integrity verification
-│   └── serve.js                # Zero-dependency static HTTP server for LAN classrooms
-├── <simulation-id>/            # 120 self-contained HTML5 simulation folders (index_vi.html & index_en.html)
-├── LICENSE                     # Dual license (MIT + PhET CC BY 4.0)
-└── NOTICE                      # Attribution & PhET modification notices
-```
+Trên GitHub Pages hoặc localhost, service worker lưu giao diện cổng và lưu thêm những tài nguyên đã tải. Dùng bản ZIP đầy đủ để mang theo toàn bộ 120 mô phỏng.
 
----
+## Chia sẻ qua mạng nội bộ lớp học
 
-## Getting Started
+Cài Git và Node.js, rồi chạy trên máy giáo viên.
 
-### Option 1 — Open Directly (Offline / USB)
-Open `index.html` directly in any modern browser (Chrome, Edge, Firefox, Safari).
-
-### Option 2 — Serve Over Classroom LAN
-```bash
-git clone https://github.com/remyvnkhiemtruong/vvk-stem-portal.git
-cd vvk-stem-portal
+```sh
+git clone https://github.com/remyvnkhiemtruong/thcsvt-stem-education.git
+cd thcsvt-stem-education
 npm start
-# or: node scripts/serve.js
 ```
-Open `http://localhost:3000` (or the teacher's LAN IP, e.g. `http://192.168.1.x:3000`).
 
----
+Mở `http://localhost:3000` trên máy giáo viên. Các thiết bị cùng mạng dùng địa chỉ LAN hiển thị trong terminal. Nếu cổng 3000 đang bận, chạy `node scripts/serve.js 3001`. Nhấn **Ctrl+C** để dừng máy chủ.
 
-## Verification
+## Cấu trúc kho
 
-```bash
+| Đường dẫn | Vai trò |
+| --- | --- |
+| `index.html` | Giao diện chính và trình mở mô phỏng |
+| `assets/js/sims-data.js` | Danh mục, bộ lọc, từ khóa và đường dẫn song ngữ |
+| `assets/js/app.js`, `assets/css/styles.css` | Tìm kiếm, trình phát và giao diện |
+| `<simulation-id>/` | Bản tiếng Việt `index_vi.html` và tiếng Anh `index_en.html` |
+| `manifest.json`, `sw.js` | Cấu hình ứng dụng web và bộ nhớ đệm |
+| `scripts/` | Máy chủ tĩnh và công cụ kiểm tra danh mục |
+
+## Kiểm tra danh mục
+
+```sh
 npm run check
-# or: node scripts/check-catalog.js
 ```
 
-Verifies all 120 simulation IDs, presence of `index_vi.html` and `index_en.html`, zero orphaned directories, and absence of stray tracker files (`gtm.js`).
+Lệnh kiểm tra số lượng mô phỏng, ID trùng, đường dẫn và từ khóa song ngữ, thư mục ngoài danh mục, bản HTML thừa và tệp `gtm.js` còn sót.
 
----
+## Giấy phép và ghi công
 
-## Attribution & License
+Mã nguồn giao diện và các script của cổng dùng giấy phép MIT. Các mô phỏng đi kèm dùng CC BY 4.0. Xem tác giả, nguồn học liệu và ghi chú về các thay đổi khi đóng gói trong [NOTICE](NOTICE) và [LICENSE](LICENSE).
 
-- **PhET Interactive Simulations:** Copyright © University of Colorado Boulder (https://phet.colorado.edu), licensed under **CC BY 4.0**.
-- **Portal UI & Engine:** Licensed under the **MIT License**. See [LICENSE](LICENSE) and [NOTICE](NOTICE) for full details.
+Cổng do Trương Minh Khiêm (`RemyVN`) và các cộng tác viên đóng gói cho hoạt động dạy và học.

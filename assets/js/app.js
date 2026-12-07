@@ -176,7 +176,7 @@
       modalLoading: 'Đang nạp mô phỏng bài học...',
       launchBtn: 'Mở mô phỏng',
       footerTagline: 'Trường THPT Võ Văn Kiệt • Cổng tra cứu và khởi chạy mô phỏng STEM ngoại tuyến',
-      footerCredit: 'Các mô phỏng tương tác bản quyền thuộc về PhET Interactive Simulations, University of Colorado Boulder (phet.colorado.edu), phát hành theo giấy phép Creative Commons Attribution 4.0 (CC BY 4.0).'
+      footerCredit: 'Xem nguồn học liệu và giấy phép sử dụng.'
     },
     en: {
       siteTitle: 'VVK STEM | Vo Van Kiet High School',
@@ -210,7 +210,7 @@
       modalLoading: 'Loading simulation...',
       launchBtn: 'Launch Simulation',
       footerTagline: 'Vo Van Kiet High School • Offline STEM & Math Interactive Simulations Portal',
-      footerCredit: 'Interactive simulations copyright by PhET Interactive Simulations, University of Colorado Boulder (phet.colorado.edu), released under Creative Commons Attribution 4.0 (CC BY 4.0).'
+      footerCredit: 'See the simulation sources and licenses.'
     }
   };
 
