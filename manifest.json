@@ -1,17 +1,17 @@
 {
-  "name": "VVK STEM Bilingual Offline Portal",
-  "short_name": "VVK STEM",
-  "description": "Cổng mô phỏng tương tác Khoa học STEM & Toán học song ngữ ngoại tuyến Trường THPT Võ Văn Kiệt",
+  "name": "THCSVT STEM Education",
+  "short_name": "THCSVT STEM",
+  "description": "Cổng mô phỏng tương tác Khoa học STEM & Toán học song ngữ ngoại tuyến Trường THCS Vĩnh Thanh",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#0284c7",
   "icons": [
     {
-      "src": "assets/img/LogoVVK.png",
+      "src": "assets/img/logo-thcs-vinh-thanh.png",
       "sizes": "256x256",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }

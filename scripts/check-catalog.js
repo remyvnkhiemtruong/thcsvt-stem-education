@@ -1,12 +1,12 @@
 /**
- * VVK STEM Portal - Catalog Integrity & Cleanliness Checker
+ * THCSVT STEM Education - Catalog Integrity & Cleanliness Checker
  * Usage: node scripts/check-catalog.js
  */
 
 const fs = require('fs');
 const path = require('path');
 
-console.log('🔍 [VVK STEM Check] Đang kiểm tra tính toàn vẹn của dữ liệu và cấu trúc kho...');
+console.log('🔍 [THCSVT STEM Check] Đang kiểm tra tính toàn vẹn của dữ liệu và cấu trúc kho...');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const SIMS_DATA_PATH = path.join(ROOT_DIR, 'assets', 'js', 'sims-data.js');
@@ -143,18 +143,18 @@ if (gtmFiles > 0) {
 }
 
 // 5. Kiểm tra logo
-if (fs.existsSync(path.join(ROOT_DIR, 'LogoVVK.png'))) {
-  console.error('❌ LogoVVK.png vẫn còn ở thư mục gốc.');
+if (fs.existsSync(path.join(ROOT_DIR, 'logo-thcs-vinh-thanh.png'))) {
+  console.error('❌ logo-thcs-vinh-thanh.png vẫn còn ở thư mục gốc.');
   errors++;
 } else {
   console.log('✅ Logo thừa ở thư mục gốc đã được loại bỏ.');
 }
 
-const logoAssetsPath = path.join(ROOT_DIR, 'assets', 'img', 'LogoVVK.png');
+const logoAssetsPath = path.join(ROOT_DIR, 'assets', 'img', 'logo-thcs-vinh-thanh.png');
 if (fs.existsSync(logoAssetsPath)) {
   const sz = fs.statSync(logoAssetsPath).size;
   if (sz > 300 * 1024) {
-    console.warn(`⚠️ Kích thước LogoVVK.png tại assets/img khá lớn: ${(sz / 1024).toFixed(1)} KB`);
+    console.warn(`⚠️ Kích thước logo-thcs-vinh-thanh.png tại assets/img khá lớn: ${(sz / 1024).toFixed(1)} KB`);
     warnings++;
   } else {
     console.log(`✅ Logo trường được tối ưu nhẹ nhàng: ${(sz / 1024).toFixed(1)} KB.`);

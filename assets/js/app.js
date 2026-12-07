@@ -1,6 +1,6 @@
 /**
- * VVK STEM PORTAL - Core Application Engine
- * Trường THPT Võ Văn Kiệt • Clean, Pure Offline Educational Platform
+ * THCSVT STEM Education - Core Application Engine
+ * Trường THCS Vĩnh Thanh • Clean, Pure Offline Educational Platform
  */
 
 (function () {
@@ -145,7 +145,7 @@
   // --- Clean Localization Strings ---
   const I18N = {
     vi: {
-      siteTitle: 'VVK STEM | Trường THPT Võ Văn Kiệt',
+      siteTitle: 'THCSVT STEM | Trường THCS Vĩnh Thanh',
       fullscreen: 'Toàn màn hình',
       themeLight: 'Sáng',
       themeDark: 'Tối',
@@ -175,11 +175,11 @@
       modalClose: 'Đóng',
       modalLoading: 'Đang nạp mô phỏng bài học...',
       launchBtn: 'Mở mô phỏng',
-      footerTagline: 'Trường THPT Võ Văn Kiệt • Cổng tra cứu và khởi chạy mô phỏng STEM ngoại tuyến',
+      footerTagline: 'Trường THCS Vĩnh Thanh • Cổng tra cứu và khởi chạy mô phỏng STEM ngoại tuyến',
       footerCredit: 'Xem nguồn học liệu và giấy phép sử dụng.'
     },
     en: {
-      siteTitle: 'VVK STEM | Vo Van Kiet High School',
+      siteTitle: 'THCSVT STEM | Vinh Thanh Lower Secondary School',
       fullscreen: 'Fullscreen',
       themeLight: 'Light',
       themeDark: 'Dark',
@@ -209,7 +209,7 @@
       modalClose: 'Close',
       modalLoading: 'Loading simulation...',
       launchBtn: 'Launch Simulation',
-      footerTagline: 'Vo Van Kiet High School • Offline STEM & Math Interactive Simulations Portal',
+      footerTagline: 'Vinh Thanh Lower Secondary School • Offline STEM & Math Interactive Simulations Portal',
       footerCredit: 'See the simulation sources and licenses.'
     }
   };
@@ -220,7 +220,7 @@
       const val = localStorage.getItem(key);
       return val !== null ? val : defaultVal;
     } catch (e) {
-      console.warn(`[VVK Portal] safeStorageGet('${key}') fallback:`, e);
+      console.warn(`[THCSVT STEM] safeStorageGet('${key}') fallback:`, e);
       return defaultVal;
     }
   }
@@ -230,7 +230,7 @@
       const raw = localStorage.getItem(key);
       return raw ? JSON.parse(raw) : defaultVal;
     } catch (e) {
-      console.warn(`[VVK Portal] safeStorageGetJson('${key}') fallback:`, e);
+      console.warn(`[THCSVT STEM] safeStorageGetJson('${key}') fallback:`, e);
       return defaultVal;
     }
   }
@@ -239,7 +239,7 @@
     try {
       localStorage.setItem(key, typeof val === 'string' ? val : JSON.stringify(val));
     } catch (e) {
-      console.warn(`[VVK Portal] safeStorageSet('${key}') failed:`, e);
+      console.warn(`[THCSVT STEM] safeStorageSet('${key}') failed:`, e);
     }
   }
 

@@ -1,6 +1,6 @@
 # THCSVT STEM Education
 
-Cổng học liệu tương tác Việt–Anh với **120 mô phỏng STEM và Toán học**. Giáo viên và học sinh có thể tìm bài theo chủ đề, chọn ngôn ngữ, rồi trình chiếu trên lớp hoặc sử dụng từ bộ tệp đã tải.
+Cổng học liệu tương tác Việt–Anh của Trường THCS Vĩnh Thanh với **120 mô phỏng STEM và Toán học**. Giáo viên và học sinh có thể tìm bài theo chủ đề, chọn ngôn ngữ, rồi trình chiếu trên lớp hoặc sử dụng từ bộ tệp đã tải.
 
 [Mở cổng mô phỏng trên GitHub Pages](https://remyvnkhiemtruong.github.io/thcsvt-stem-education/)
 

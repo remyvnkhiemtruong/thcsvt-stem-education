@@ -1,5 +1,5 @@
 /**
- * VVK STEM Portal - Mini Static HTTP Server
+ * THCSVT STEM Education - Mini Static HTTP Server
  * Runs without external npm dependencies using Node.js built-in modules.
  * Usage: node scripts/serve.js [port]
  */
@@ -76,8 +76,8 @@ const server = http.createServer((req, res) => {
 
 server.listen(PORT, '0.0.0.0', () => {
   console.log('==================================================');
-  console.log('🚀 VVK STEM Bilingual Offline Portal Server');
-  console.log('   Trường THPT Võ Văn Kiệt • Cổng học tập STEM');
+  console.log('🚀 THCSVT STEM Education Server');
+  console.log('   Trường THCS Vĩnh Thanh • Cổng học tập STEM');
   console.log('==================================================');
   console.log(`\n Máy tính cục bộ:   http://localhost:${PORT}`);
   

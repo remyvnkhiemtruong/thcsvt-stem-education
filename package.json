@@ -1,7 +1,7 @@
 {
-  "name": "vvk-stem-portal",
+  "name": "thcsvt-stem-education",
   "version": "1.1.0",
-  "description": "Kho Mô Phỏng VVK STEM Song Ngữ Ngoại Tuyến (Trường THPT Võ Văn Kiệt)",
+  "description": "Kho Mô Phỏng THCSVT STEM Song Ngữ Ngoại Tuyến (Trường THCS Vĩnh Thanh)",
   "scripts": {
     "start": "node scripts/serve.js",
     "check": "node scripts/check-catalog.js",
@@ -19,6 +19,6 @@
     "mathematics",
     "biology"
   ],
-  "author": "Trường THPT Võ Văn Kiệt",
+  "author": "Trường THCS Vĩnh Thanh",
   "license": "MIT"
 }

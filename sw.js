@@ -1,9 +1,9 @@
 /**
- * VVK STEM Portal - Service Worker
+ * THCSVT STEM Education - Service Worker
  * Provides offline caching for portal app shell
  */
 
-const CACHE_NAME = 'vvk-stem-portal-v1';
+const CACHE_NAME = 'thcsvt-stem-education-v2';
 const APP_SHELL = [
   './',
   './index.html',
@@ -11,7 +11,7 @@ const APP_SHELL = [
   './assets/css/styles.css',
   './assets/js/app.js',
   './assets/js/sims-data.js',
-  './assets/img/LogoVVK.png'
+  './assets/img/logo-thcs-vinh-thanh.png'
 ];
 
 self.addEventListener('install', (e) => {
